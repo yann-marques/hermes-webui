@@ -57,7 +57,7 @@ services:
       - "127.0.0.1:8642:8642"
     volumes:
       # Persist config, state, sessions, skills, memory across restarts
-      - hermes-home:/home/hermes/.hermes
+      - ./hermes-home:/home/hermes/.hermes
       # Expose agent source so the WebUI can install dependencies from it
       - hermes-agent-src:/opt/hermes
     environment:
@@ -105,10 +105,10 @@ services:
     depends_on:
       - hermes-agent
     ports:
-      - "127.0.0.1:8787:8787"
+      - 8787:8787
     volumes:
       # Same hermes home as the agent — shares config, sessions, state
-      - hermes-home:/home/hermeswebui/.hermes
+      - ./hermes-home:/home/hermeswebui/.hermes
       # Agent source mounted where docker_init.bash expects it.
       # Mounted read-only — the WebUI only reads this volume to install
       # the agent's Python dependencies at startup (`uv pip install`).
@@ -170,5 +170,5 @@ volumes:
   #     docker compose up -d
   #
   #   The full procedure (and why) is documented in docs/docker.md.
-  hermes-home:
+  #hermes-home:
   hermes-agent-src:

@@ -1,0 +1,42 @@
+{
+  "nous": [
+    "/home/hermes/.hermes/profiles/gmgn-analyst/auth.json",
+    null,
+    null,
+    "/home/hermes/.hermes/auth.json",
+    null,
+    null
+  ],
+  "openai-codex": [
+    "/home/hermeswebui/.hermes/profiles/gmgn-analyst/auth.json",
+    null,
+    null,
+    "/home/hermeswebui/.hermes/auth.json",
+    null,
+    null
+  ],
+  "xai-oauth": [
+    "/home/hermes/.hermes/profiles/gmgn-analyst/auth.json",
+    null,
+    null,
+    "/home/hermes/.hermes/auth.json",
+    null,
+    null
+  ],
+  "anthropic": [
+    "/home/hermeswebui/.hermes/profiles/gmgn-analyst/auth.json",
+    null,
+    null,
+    "/home/hermeswebui/.hermes/auth.json",
+    null,
+    null
+  ],
+  "google-ai-ultra": [
+    "/home/hermeswebui/.hermes/profiles/gmgn-analyst/auth.json",
+    null,
+    null,
+    "/home/hermeswebui/.hermes/auth.json",
+    null,
+    null
+  ]
+}

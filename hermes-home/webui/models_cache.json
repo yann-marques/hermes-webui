@@ -3,8 +3,8 @@
   "_source_fingerprint": {
     "config_yaml": {
       "path": "/home/hermeswebui/.hermes/config.yaml",
-      "mtime_ns": 1797441451444434209,
-      "size": 136919
+      "mtime_ns": 1797442938936890535,
+      "size": 136972
     },
     "auth_json": {
       "path": "/home/hermeswebui/.hermes/auth.json",
@@ -168,7 +168,7 @@
       }
     }
   },
-  "_built_at": 1797441536.2937472,
+  "_built_at": 1797443194.9525652,
   "active_provider": "auto",
   "default_model": "anthropic/claude-opus-4.6",
   "configured_model_badges": {

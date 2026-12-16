@@ -1,0 +1,44 @@
+# Profil Hermes : gmgn-news — sous-agent « News / Social » (lecture seule)
+# Appelé par gmgn-analyst via delegate_task (backend profile_routes).
+# Installé par hermes-profiles/install.sh dans hermes-home/profiles/gmgn-news/.
+_config_version: 59
+
+model:
+  provider: ovh-ai-endpoints
+  default: DeepSeek-V4.1-Flash-1017
+
+providers:
+  ovh-ai-endpoints:
+    name: "OVH AI Endpoints"
+    base_url: "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
+    key_env: OVH_AI_ENDPOINTS_API_KEY   # défini dans le .env du profil
+    api_mode: chat_completions
+    model: DeepSeek-V4.1-Flash-1017
+
+agent:
+  # OVH (DeepSeek V4.1) n'accepte que low | high | xhigh | max : "medium" (défaut
+  # Hermes) fait renvoyer un stream vide ("Provider returned an empty stream").
+  reasoning_effort: "low"
+  reasoning_overrides:
+    "DeepSeek-V4.1-Flash-1017": "low"
+  max_turns: 12
+
+# Feuille de l'arbre : ce profil ne délègue pas.
+delegation:
+  orchestrator_enabled: false
+
+# gmgn-cli lit GMGN_API_KEY dans l'environnement. Hermes retire les secrets
+# (…KEY, …TOKEN) de l'environnement du terminal, sauf ceux listés ici.
+# GMGN_PRIVATE_KEY n'est volontairement jamais transmis : sans elle, swap/ordres
+# sont impossibles (lecture seule garantie côté API).
+terminal:
+  env_passthrough: [GMGN_API_KEY]
+
+platform_toolsets:
+  api_server: [skills, terminal, web]
+  webhook: [skills, terminal, web]
+  cli: [skills, terminal, web]
+
+memory:
+  memory_enabled: false
+  user_profile_enabled: false

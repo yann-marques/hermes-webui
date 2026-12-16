@@ -1,0 +1,402 @@
+{
+  "session_id": "3f554c2d8dea",
+  "title": "Salutation et attente du payload JSON",
+  "workspace": "/workspace",
+  "created_workspace": "/workspace",
+  "model": "DeepSeek-V4.1-Flash-1017",
+  "model_provider": "ovh-ai-endpoints",
+  "reasoning_effort": "high",
+  "model_explicit_pick_signature": null,
+  "created_at": 1797443214.369665,
+  "updated_at": 1797443519.2811046,
+  "pinned": false,
+  "archived": false,
+  "project_id": null,
+  "profile": "gmgn-analyst",
+  "input_tokens": 8205,
+  "output_tokens": 372,
+  "estimated_cost": 0.00300855,
+  "cache_read_tokens": 0,
+  "cache_write_tokens": 0,
+  "personality": null,
+  "active_stream_id": null,
+  "pending_user_message": null,
+  "pending_attachments": [],
+  "pending_started_at": null,
+  "pending_user_source": null,
+  "_webui_pending_user_timestamp_identity": null,
+  "compression_anchor_visible_idx": null,
+  "compression_anchor_message_key": null,
+  "compression_anchor_summary": null,
+  "pre_compression_snapshot": false,
+  "pre_compression_continuation_session_id": null,
+  "context_engine": null,
+  "compression_anchor_engine": null,
+  "compression_anchor_mode": null,
+  "compression_anchor_details": {},
+  "context_engine_state": {},
+  "context_length": 1048576,
+  "threshold_tokens": 524288,
+  "last_prompt_tokens": 8205,
+  "post_compression_context_tokens_estimate": null,
+  "compression_recovery": {},
+  "recommended_recovery_action": null,
+  "compression_recovery_source_session_id": null,
+  "compression_recovery_action": null,
+  "truncation_watermark": null,
+  "truncation_boundary": null,
+  "clear_generation": null,
+  "intentional_shrink_generation": null,
+  "transcript_generation": 0,
+  "transcript_generation_baseline": 0,
+  "gateway_routing": null,
+  "gateway_routing_history": [],
+  "last_used_model": "DeepSeek-V4.1-Flash-1017",
+  "llm_title_generated": true,
+  "manual_title": false,
+  "parent_session_id": null,
+  "worktree_path": null,
+  "worktree_branch": null,
+  "worktree_repo_root": null,
+  "worktree_created_at": null,
+  "is_cli_session": false,
+  "source_tag": null,
+  "raw_source": null,
+  "session_source": null,
+  "source_label": null,
+  "read_only": false,
+  "enabled_toolsets": null,
+  "composer_draft": {
+    "text": "",
+    "files": []
+  },
+  "process_wakeup_pause": {},
+  "share_token": null,
+  "share_created_at": null,
+  "gateway_run": null,
+  "delegation_reservation": null,
+  "delegation_cutoff_ts": null,
+  "skill_provenance": {},
+  "skill_provenance_generation": 0,
+  "message_count": 8,
+  "visible_message_count": 8,
+  "_mc_v": 1,
+  "anchor_scene_index": {
+    "f513233d1fd4ad92cac4f237c84e8a7b2b04819ce261d579930c0b09f6614bf1": 1797443519.3361745
+  },
+  "messages": [
+    {
+      "role": "user",
+      "content": "[Workspace::v1: /workspace]\nbonjour",
+      "message_uid": "9d6244aeb54a4660a114b683552160a9",
+      "timestamp": 1797443214.4391913,
+      "api_content": "[Workspace::v1: /workspace]\nbonjour",
+      "_db_persisted": true,
+      "_row_id": 1,
+      "_db_row_snapshot": "e64a372cad46e3acb66bac9cd43f6235",
+      "id": 1,
+      "_active_turn_token": "e890c01f7efa4c33b11fa5996e92cdc0:1797443214.4391913"
+    },
+    {
+      "role": "assistant",
+      "content": "Your request was not processed. Send it again if you still want me to carry it out.",
+      "display_kind": "failed_turn",
+      "display_metadata": {
+        "error": "Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).",
+        "error_surface": {
+          "layer": "streaming",
+          "code": "unknown",
+          "retryable": true,
+          "provider": "custom",
+          "model": "DeepSeek-V4.1-Flash-1017",
+          "provider_label": "custom"
+        }
+      },
+      "timestamp": 1797443234.9614573,
+      "_db_persisted": true,
+      "_row_id": 2,
+      "message_uid": "84e514c9fd7f4c96874ea5747104bf6c",
+      "_db_row_snapshot": "c1ff52427fea12c12c8ff3c0d05ecbef",
+      "id": 2
+    },
+    {
+      "role": "assistant",
+      "content": "**Error:** Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).",
+      "timestamp": 1797443234,
+      "_error": true,
+      "_turnDuration": 20.535,
+      "provider_details": "Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response)."
+    },
+    {
+      "role": "user",
+      "content": "bonjour again",
+      "timestamp": 1797443483.3440256,
+      "_active_turn_token": "dfe83d311e804d93b92fd6088baf9858:1797443483.3440256",
+      "_recovered": true,
+      "api_content": "[Workspace::v1: /workspace]\nbonjour again"
+    },
+    {
+      "role": "assistant",
+      "content": "**Task cancelled:** Task cancelled.\n\n*The run was cancelled by the user before Gmgn-analyst finished. No provider failure occurred.*",
+      "_error": true,
+      "provider_details": "Task cancelled.",
+      "provider_details_label": "Cancellation details",
+      "timestamp": 1797443498
+    },
+    {
+      "role": "assistant",
+      "content": "Your request was not processed. Send it again if you still want me to carry it out.",
+      "timestamp": 1797443498.3504367
+    },
+    {
+      "role": "user",
+      "content": "[Workspace::v1: /workspace]\nbonjour",
+      "message_uid": "9d6244aeb54a4660a114b683552160a9",
+      "timestamp": 1797443214.4391913,
+      "api_content": "[Workspace::v1: /workspace]\nbonjour",
+      "_db_persisted": true,
+      "_row_id": 1,
+      "_db_row_snapshot": "e64a372cad46e3acb66bac9cd43f6235",
+      "id": 1,
+      "_active_turn_token": "87f686573fb04edd915d5baad02861c6:1797443516.9233749"
+    },
+    {
+      "role": "assistant",
+      "content": "Bonjour 👋\n\nJe suis l'agent d'analyse GMGN. Je ne traite rien tant que je n'ai pas reçu de payload de signal : mon entrée attendue est l'objet JSON du filter worker, avec `mint`, `symbol`, `signal`, `snapshots` (t0 / t5) et `filters`.\n\nDès que tu m'envoies ce JSON, je lance en parallèle les 3 sous-agents (news, security, market) et je rends une décision `BUY` / `WATCH` / `SKIP` avec `confidence`, `red_flags`, `reasons` et un `summary_fr` prêt pour Telegram.\n\nRappels de cadre : je suis en lecture seule (aucun swap, aucune clé privée, aucune écriture en base ni envoi Telegram — c'est le code Python qui s'en charge), et en cas de données incomplètes ou de doute, la réponse sera `WATCH` ou `SKIP`, jamais `BUY`.",
+      "reasoning": "The user says \"bonjour\". Simple greeting. But wait — the previous turn said \"Your request was not processed.\" Hmm, that seems to be a system artifact. The user just says hello twice.\n\nI'm the gmgn-analyst agent. Protocol: wait for JSON input from filter worker. No JSON input given. I should respond simply, in French, explaining what I do and that I await a signal payload.\n\nNo tool calls needed — this is a direct short answer. Should be concise.\n\nBut note the guardrails: I should not fabricate analysis. There's no input. So just greet and state readiness, maybe give the expected JSON shape briefly.\n\nI shouldn't call delegate_task without input. Just answer.",
+      "finish_reason": "stop",
+      "timestamp": 1797443519.2169435,
+      "reasoning_content": "The user says \"bonjour\". Simple greeting. But wait — the previous turn said \"Your request was not processed.\" Hmm, that seems to be a system artifact. The user just says hello twice.\n\nI'm the gmgn-analyst agent. Protocol: wait for JSON input from filter worker. No JSON input given. I should respond simply, in French, explaining what I do and that I await a signal payload.\n\nNo tool calls needed — this is a direct short answer. Should be concise.\n\nBut note the guardrails: I should not fabricate analysis. There's no input. So just greet and state readiness, maybe give the expected JSON shape briefly.\n\nI shouldn't call delegate_task without input. Just answer.",
+      "display_metadata": {
+        "reasoning_tokens": 147
+      },
+      "_db_persisted": true,
+      "_row_id": 14,
+      "message_uid": "977a0e9f32dc43489b678592971145a4",
+      "_db_row_snapshot": "b9f5724ebfafa3d0b14b135074b10bd9",
+      "id": 6,
+      "_turnDuration": 2.353,
+      "_turnTps": 158.1,
+      "_firstTokenMs": 1324,
+      "_usedModel": "DeepSeek-V4.1-Flash-1017",
+      "_turnUsage": {
+        "input_tokens": 8205,
+        "output_tokens": 372,
+        "estimated_cost": 0.00300855,
+        "cache_read_tokens": 0,
+        "cache_write_tokens": 0,
+        "cache_hit_percent": null
+      }
+    }
+  ],
+  "tool_calls": [],
+  "anchor_activity_scenes": {
+    "f513233d1fd4ad92cac4f237c84e8a7b2b04819ce261d579930c0b09f6614bf1": {
+      "version": "anchor_activity_scene_record_v1",
+      "message_index": 7,
+      "message_ref": "f513233d1fd4ad92cac4f237c84e8a7b2b04819ce261d579930c0b09f6614bf1",
+      "stream_id": "87f686573fb04edd915d5baad02861c6",
+      "scene": {
+        "version": "activity_scene_v1",
+        "mode": "compact_worklog",
+        "identity": {
+          "session_id": "3f554c2d8dea",
+          "turn_id": "local:3f554c2d8dea:87f686573fb04edd915d5baad02861c6:assistant",
+          "run_id": "87f686573fb04edd915d5baad02861c6",
+          "stream_id": "87f686573fb04edd915d5baad02861c6",
+          "source_message_refs": [
+            "{\"role\":\"assistant\",\"content\":\"Bonjour 👋 Je suis l'agent d'analyse GMGN. Je ne traite rien tant que je n'ai pas reçu de payload de signal : mon entrée attendue est l'objet JSON du filter worker, avec `mint`, `symbol`, `signal`, `snapshots` (t0 / t5) et `filters`. Dès que tu m'envoies ce JSON, je lance en parallèle les 3 sous-agents (news, security, market) et je rends une décision `BUY` / `WATCH` / `SKIP` avec `confidence`, `red_flags`, `reasons` et un `summary_fr` prêt pour Telegram. Rappels de cadre : je suis en lecture seule (aucun swap, aucune clé privée, aucune écriture en base ni envoi Telegram — c'est le code Python qui s'en charge), et en cas de données incomplètes ou de doute, la réponse sera `WATCH` ou `SKIP`, jamais `BUY`.\",\"timestamp\":1797443519.2169435}"
+          ]
+        },
+        "lifecycle": {
+          "status": "completed",
+          "terminal_state": "completed",
+          "started_at": 1797443517.519,
+          "completed_at": 1797443519.305
+        },
+        "final_answer": "Bonjour 👋\n\nJe suis l'agent d'analyse GMGN. Je ne traite rien tant que je n'ai pas reçu de payload de signal : mon entrée attendue est l'objet JSON du filter worker, avec `mint`, `symbol`, `signal`, `snapshots` (t0 / t5) et `filters`.\n\nDès que tu m'envoies ce JSON, je lance en parallèle les 3 sous-agents (news, security, market) et je rends une décision `BUY` / `WATCH` / `SKIP` avec `confidence`, `red_flags`, `reasons` et un `summary_fr` prêt pour Telegram.\n\nRappels de cadre : je suis en lecture seule (aucun swap, aucune clé privée, aucune écriture en base ni envoi Telegram — c'est le code Python qui s'en charge), et en cas de données incomplètes ou de doute, la réponse sera `WATCH` ou `SKIP`, jamais `BUY`.",
+        "final_message_ref": "{\"role\":\"assistant\",\"content\":\"Bonjour 👋 Je suis l'agent d'analyse GMGN. Je ne traite rien tant que je n'ai pas reçu de payload de signal : mon entrée attendue est l'objet JSON du filter worker, avec `mint`, `symbol`, `signal`, `snapshots` (t0 / t5) et `filters`. Dès que tu m'envoies ce JSON, je lance en parallèle les 3 sous-agents (news, security, market) et je rends une décision `BUY` / `WATCH` / `SKIP` avec `confidence`, `red_flags`, `reasons` et un `summary_fr` prêt pour Telegram. Rappels de cadre : je suis en lecture seule (aucun swap, aucune clé privée, aucune écriture en base ni envoi Telegram — c'est le code Python qui s'en charge), et en cas de données incomplètes ou de doute, la réponse sera `WATCH` ou `SKIP`, jamais `BUY`.\",\"timestamp\":1797443519.2169435}",
+        "terminal_state": "completed",
+        "activity_rows": [
+          {
+            "row_id": "settled:3f554c2d8dea:87f686573fb04edd915d5baad02861c6:thinking:7:0",
+            "order_index": 0,
+            "kind": "reasoning",
+            "role": "thinking",
+            "display_hint": "collapsed_thinking",
+            "display_hints": {
+              "compact_worklog": "collapsed_thinking",
+              "transparent_stream": "chronological_activity"
+            },
+            "source_event_type": "reasoning",
+            "event_id": null,
+            "local_id": null,
+            "run_id": null,
+            "stream_id": "87f686573fb04edd915d5baad02861c6",
+            "seq": 0,
+            "status": "completed",
+            "created_at": null,
+            "identity": {
+              "event_id": null,
+              "local_id": null,
+              "run_id": null,
+              "stream_id": "87f686573fb04edd915d5baad02861c6",
+              "seq": 0
+            },
+            "group": {
+              "group_key": "assistant:7",
+              "activity_burst_id": null,
+              "activity_segment_seq": null,
+              "assistant_msg_idx": 7
+            },
+            "text": "The user says \"bonjour\". Simple greeting. But wait — the previous turn said \"Your request was not processed.\" Hmm, that seems to be a system artifact. The user just says hello twice.\n\nI'm the gmgn-analyst agent. Protocol: wait for JSON input from filter worker. No JSON input given. I should respond simply, in French, explaining what I do and that I await a signal payload.\n\nNo tool calls needed — this is a direct short answer. Should be concise.\n\nBut note the guardrails: I should not fabricate analysis. There's no input. So just greet and state readiness, maybe give the expected JSON shape briefly.\n\nI shouldn't call delegate_task without input. Just answer.",
+            "thinking": {
+              "text": "The user says \"bonjour\". Simple greeting. But wait — the previous turn said \"Your request was not processed.\" Hmm, that seems to be a system artifact. The user just says hello twice.\n\nI'm the gmgn-analyst agent. Protocol: wait for JSON input from filter worker. No JSON input given. I should respond simply, in French, explaining what I do and that I await a signal payload.\n\nNo tool calls needed — this is a direct short answer. Should be concise.\n\nBut note the guardrails: I should not fabricate analysis. There's no input. So just greet and state readiness, maybe give the expected JSON shape briefly.\n\nI shouldn't call delegate_task without input. Just answer.",
+              "preview": "The user says \"bonjour\". Simple greeting. But wait — the previous turn said \"Your request was not processed.\" Hmm, that seems to be a system artifact. The user just says hello t...",
+              "dedupe_key": "thinking:the user says \"bonjour\". simple greeting. but wait — the previous turn said \"your request was not processed.\" hmm, that seems to be a system artifact. the user just says hello twice. i'm the gmgn-analyst agent. protocol: wait for json input from filter worker. no json input given. i should respond simply, in french, explaining what i do and that i await a signal payload. no tool calls needed — this is a direct short answer. should be concise. but note the guardrails: i should not fabricate analysis. there's no input. so just greet and state readiness, maybe give the expected json shape briefly. i shouldn't call delegate_task without input. just answer."
+            },
+            "tool_call_id": null,
+            "tool": null,
+            "payload": {
+              "assistant_msg_idx": 7,
+              "text": "The user says \"bonjour\". Simple greeting. But wait — the previous turn said \"Your request was not processed.\" Hmm, that seems to be a system artifact. The user just says hello twice.\n\nI'm the gmgn-analyst agent. Protocol: wait for JSON input from filter worker. No JSON input given. I should respond simply, in French, explaining what I do and that I await a signal payload.\n\nNo tool calls needed — this is a direct short answer. Should be concise.\n\nBut note the guardrails: I should not fabricate analysis. There's no input. So just greet and state readiness, maybe give the expected JSON shape briefly.\n\nI shouldn't call delegate_task without input. Just answer."
+            }
+          },
+          {
+            "row_id": "87f686573fb04edd915d5baad02861c6:81",
+            "order_index": 1,
+            "kind": "terminal_status",
+            "role": "terminal",
+            "display_hint": "terminal_status_row",
+            "display_hints": {
+              "compact_worklog": "terminal_status_row",
+              "transparent_stream": "chronological_activity"
+            },
+            "source_event_type": "done",
+            "event_id": "87f686573fb04edd915d5baad02861c6:81",
+            "local_id": "3f554c2d8dea:local:3f554c2d8dea:87f686573fb04edd915d5baad02861c6:assistant:done:81",
+            "run_id": "87f686573fb04edd915d5baad02861c6",
+            "stream_id": "87f686573fb04edd915d5baad02861c6",
+            "seq": 1,
+            "status": "completed",
+            "created_at": 1797443519.305,
+            "identity": {
+              "event_id": "87f686573fb04edd915d5baad02861c6:81",
+              "local_id": "3f554c2d8dea:local:3f554c2d8dea:87f686573fb04edd915d5baad02861c6:assistant:done:81",
+              "run_id": "87f686573fb04edd915d5baad02861c6",
+              "stream_id": "87f686573fb04edd915d5baad02861c6",
+              "seq": 81
+            },
+            "group": {
+              "group_key": "segment:1",
+              "activity_burst_id": 0,
+              "activity_segment_seq": 1,
+              "assistant_msg_idx": null
+            },
+            "text": "",
+            "thinking": null,
+            "tool_call_id": null,
+            "tool": null,
+            "payload": {
+              "activityBurstId": 0,
+              "activitySegmentSeq": 1,
+              "status": "completed",
+              "usage": {
+                "cache_hit_percent": null,
+                "cache_read_tokens": 0,
+                "cache_write_tokens": 0,
+                "context_length": 1048576,
+                "duration_seconds": 2.353,
+                "estimated_cost": 0.00300855,
+                "input_tokens": 8205,
+                "last_prompt_tokens": 8205,
+                "output_tokens": 372,
+                "post_compression_context_tokens_estimate": null,
+                "threshold_tokens": 524288,
+                "tps": 158.1,
+                "ttft_ms": 1324,
+                "turn_cache_hit_percent": null,
+                "used_model": "DeepSeek-V4.1-Flash-1017"
+              }
+            }
+          }
+        ],
+        "artifacts": [],
+        "side_effects": [],
+        "turn_duration": 2.353
+      },
+      "updated_at": 1797443519.3361745
+    }
+  },
+  "context_messages": [
+    {
+      "role": "user",
+      "content": "[Workspace::v1: /workspace]\nbonjour",
+      "message_uid": "9d6244aeb54a4660a114b683552160a9",
+      "timestamp": 1797443214.4391913,
+      "api_content": "[Workspace::v1: /workspace]\nbonjour",
+      "_db_persisted": true,
+      "_row_id": 1,
+      "_db_row_snapshot": "e64a372cad46e3acb66bac9cd43f6235",
+      "id": 1,
+      "_active_turn_token": "87f686573fb04edd915d5baad02861c6:1797443516.9233749"
+    },
+    {
+      "role": "assistant",
+      "content": "Your request was not processed. Send it again if you still want me to carry it out.",
+      "display_kind": "failed_turn",
+      "display_metadata": {
+        "error": "Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).",
+        "error_surface": {
+          "layer": "streaming",
+          "code": "unknown",
+          "retryable": true,
+          "provider": "custom",
+          "model": "DeepSeek-V4.1-Flash-1017",
+          "provider_label": "custom"
+        }
+      },
+      "timestamp": 1797443234.9614573,
+      "_db_persisted": true,
+      "_row_id": 2,
+      "message_uid": "84e514c9fd7f4c96874ea5747104bf6c",
+      "_db_row_snapshot": "c1ff52427fea12c12c8ff3c0d05ecbef",
+      "id": 2
+    },
+    {
+      "role": "user",
+      "content": "bonjour again",
+      "timestamp": 1797443483.3440256,
+      "_active_turn_token": "dfe83d311e804d93b92fd6088baf9858:1797443483.3440256",
+      "_recovered": true,
+      "api_content": "[Workspace::v1: /workspace]\nbonjour again"
+    },
+    {
+      "role": "user",
+      "content": "bonjour",
+      "message_uid": "c6d43466b9fc4cac982f6aa4d7cde02c",
+      "timestamp": 1797443516.923375,
+      "api_content": "[Workspace::v1: /workspace]\nbonjour",
+      "_db_persisted": true,
+      "_row_id": 13,
+      "_db_row_snapshot": "e64a372cad46e3acb66bac9cd43f6235",
+      "id": 5
+    },
+    {
+      "role": "assistant",
+      "content": "Bonjour 👋\n\nJe suis l'agent d'analyse GMGN. Je ne traite rien tant que je n'ai pas reçu de payload de signal : mon entrée attendue est l'objet JSON du filter worker, avec `mint`, `symbol`, `signal`, `snapshots` (t0 / t5) et `filters`.\n\nDès que tu m'envoies ce JSON, je lance en parallèle les 3 sous-agents (news, security, market) et je rends une décision `BUY` / `WATCH` / `SKIP` avec `confidence`, `red_flags`, `reasons` et un `summary_fr` prêt pour Telegram.\n\nRappels de cadre : je suis en lecture seule (aucun swap, aucune clé privée, aucune écriture en base ni envoi Telegram — c'est le code Python qui s'en charge), et en cas de données incomplètes ou de doute, la réponse sera `WATCH` ou `SKIP`, jamais `BUY`.",
+      "reasoning": "The user says \"bonjour\". Simple greeting. But wait — the previous turn said \"Your request was not processed.\" Hmm, that seems to be a system artifact. The user just says hello twice.\n\nI'm the gmgn-analyst agent. Protocol: wait for JSON input from filter worker. No JSON input given. I should respond simply, in French, explaining what I do and that I await a signal payload.\n\nNo tool calls needed — this is a direct short answer. Should be concise.\n\nBut note the guardrails: I should not fabricate analysis. There's no input. So just greet and state readiness, maybe give the expected JSON shape briefly.\n\nI shouldn't call delegate_task without input. Just answer.",
+      "finish_reason": "stop",
+      "timestamp": 1797443519.2169435,
+      "reasoning_content": "The user says \"bonjour\". Simple greeting. But wait — the previous turn said \"Your request was not processed.\" Hmm, that seems to be a system artifact. The user just says hello twice.\n\nI'm the gmgn-analyst agent. Protocol: wait for JSON input from filter worker. No JSON input given. I should respond simply, in French, explaining what I do and that I await a signal payload.\n\nNo tool calls needed — this is a direct short answer. Should be concise.\n\nBut note the guardrails: I should not fabricate analysis. There's no input. So just greet and state readiness, maybe give the expected JSON shape briefly.\n\nI shouldn't call delegate_task without input. Just answer.",
+      "display_metadata": {
+        "reasoning_tokens": 147
+      },
+      "_db_persisted": true,
+      "_row_id": 14,
+      "message_uid": "977a0e9f32dc43489b678592971145a4",
+      "_db_row_snapshot": "b9f5724ebfafa3d0b14b135074b10bd9",
+      "id": 6
+    }
+  ]
+}

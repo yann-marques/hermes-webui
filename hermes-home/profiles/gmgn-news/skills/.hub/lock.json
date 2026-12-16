@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "installed": {
+    "gmgn-narrative": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/gmgnai/gmgn-skills/gmgn-narrative",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:4e25e08a4a48eead",
+      "install_path": "gmgn-narrative",
+      "files": [
+        "SKILL.md",
+        "references/interfaces.md",
+        "references/patterns.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-narrative",
+        "source_revision": "a7aa99cc826962d833114aaa4a109772a9f070e6"
+      },
+      "scan_provenance": {
+        "bundle_hash": "sha256:4e25e08a4a48eead60e91c74a72e461e23828362fac8c42ca7e976e6073e35b4",
+        "scanner_version": "skills-guard-v18",
+        "source": "skills-sh/gmgnai/gmgn-skills/gmgn-narrative",
+        "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-narrative",
+        "trust_level": "community",
+        "verdict": "safe",
+        "findings": [
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 9,
+            "match": "**BEFORE RUNNING ANY COMMAND: Run `gmgn-cli config --check`. If exit code is 0, proceed normally. If exit code is 1, ...",
+            "description": "npm install without version pinning"
+          }
+        ],
+        "rules": [
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-12-16T17:48:24.605442+00:00",
+        "summary": "gmgn-narrative: safe — 1 finding(s) in supply_chain",
+        "fresh": true
+      },
+      "installed_at": "2026-12-16T17:48:24.617771+00:00",
+      "updated_at": "2026-12-16T17:48:24.617771+00:00"
+    },
+    "gmgn-callout": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/gmgnai/gmgn-skills/gmgn-callout",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:a1ae16ccbe35c77d",
+      "install_path": "gmgn-callout",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-callout",
+        "source_revision": "a7aa99cc826962d833114aaa4a109772a9f070e6"
+      },
+      "scan_provenance": {
+        "bundle_hash": "sha256:a1ae16ccbe35c77dba1c0510e5b6765587b0a45868339f3b00164ce94300b334",
+        "scanner_version": "skills-guard-v18",
+        "source": "skills-sh/gmgnai/gmgn-skills/gmgn-callout",
+        "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-callout",
+        "trust_level": "community",
+        "verdict": "safe",
+        "findings": [
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 9,
+            "match": "**BEFORE RUNNING ANY COMMAND: Run `gmgn-cli config --check`. If exit code is 0, proceed normally. If exit code is 1, ...",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 54,
+            "match": "- `gmgn-cli` installed globally — if missing, run: `npm install -g gmgn-cli`",
+            "description": "npm install without version pinning"
+          }
+        ],
+        "rules": [
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-12-16T17:48:28.490140+00:00",
+        "summary": "gmgn-callout: safe — 2 finding(s) in supply_chain",
+        "fresh": true
+      },
+      "installed_at": "2026-12-16T17:48:28.500184+00:00",
+      "updated_at": "2026-12-16T17:48:28.500184+00:00"
+    },
+    "gmgn-callout-score": {
+      "source": "skills.sh",
+      "identifier": "skills-sh/gmgnai/gmgn-skills/gmgn-callout-score",
+      "trust_level": "community",
+      "scan_verdict": "safe",
+      "content_hash": "sha256:be974c5c466bfac4",
+      "install_path": "gmgn-callout-score",
+      "files": [
+        "SKILL.md"
+      ],
+      "metadata": {
+        "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-callout-score",
+        "source_revision": "a7aa99cc826962d833114aaa4a109772a9f070e6"
+      },
+      "scan_provenance": {
+        "bundle_hash": "sha256:be974c5c466bfac479a0e2700e104eeed3ed32446fd729573d6d9f88f2e3da41",
+        "scanner_version": "skills-guard-v18",
+        "source": "skills-sh/gmgnai/gmgn-skills/gmgn-callout-score",
+        "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-callout-score",
+        "trust_level": "community",
+        "verdict": "safe",
+        "findings": [
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 48,
+            "match": "**BEFORE RUNNING ANY COMMAND: Run `gmgn-cli config --check`. If exit code is 0, proceed normally. If exit code is 1, ...",
+            "description": "npm install without version pinning"
+          },
+          {
+            "pattern_id": "unpinned_npm_install",
+            "severity": "medium",
+            "category": "supply_chain",
+            "file": "SKILL.md",
+            "line": 139,
+            "match": "- `gmgn-cli` installed globally (`npm install -g gmgn-cli`), version **1.6.7 or newer** —",
+            "description": "npm install without version pinning"
+          }
+        ],
+        "rules": [
+          "unpinned_npm_install"
+        ],
+        "scanned_at": "2026-12-16T17:48:32.323192+00:00",
+        "summary": "gmgn-callout-score: safe — 2 finding(s) in supply_chain",
+        "fresh": true
+      },
+      "installed_at": "2026-12-16T17:48:32.330732+00:00",
+      "updated_at": "2026-12-16T17:48:32.330732+00:00"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "bundle_hash": "sha256:1a6fe9b250ae91861719e2cb8a31f23202f1833abad3d204b01eb6e168cf0867",
+  "scanner_version": "skills-guard-v18",
+  "source": "skills-sh/gmgnai/gmgn-skills/gmgn-token",
+  "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-token",
+  "trust_level": "community",
+  "verdict": "safe",
+  "findings": [
+    {
+      "pattern_id": "unpinned_npm_install",
+      "severity": "medium",
+      "category": "supply_chain",
+      "file": "SKILL.md",
+      "line": 9,
+      "match": "**BEFORE RUNNING ANY COMMAND: Run `gmgn-cli config --check`. If exit code is 0, proceed normally. If exit code is 1, ...",
+      "description": "npm install without version pinning"
+    },
+    {
+      "pattern_id": "unpinned_npm_install",
+      "severity": "medium",
+      "category": "supply_chain",
+      "file": "SKILL.md",
+      "line": 53,
+      "match": "- `gmgn-cli` installed globally \u2014 if missing, run: `npm install -g gmgn-cli`",
+      "description": "npm install without version pinning"
+    }
+  ],
+  "rules": [
+    "unpinned_npm_install"
+  ],
+  "scanned_at": "2026-12-16T17:48:38.684626+00:00",
+  "summary": "gmgn-token: safe \u2014 2 finding(s) in supply_chain",
+  "fresh": true
+}

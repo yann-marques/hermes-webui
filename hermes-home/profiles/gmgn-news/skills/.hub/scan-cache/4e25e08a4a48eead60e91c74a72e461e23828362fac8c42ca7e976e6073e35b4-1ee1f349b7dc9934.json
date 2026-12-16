@@ -1,0 +1,25 @@
+{
+  "bundle_hash": "sha256:4e25e08a4a48eead60e91c74a72e461e23828362fac8c42ca7e976e6073e35b4",
+  "scanner_version": "skills-guard-v18",
+  "source": "skills-sh/gmgnai/gmgn-skills/gmgn-narrative",
+  "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-narrative",
+  "trust_level": "community",
+  "verdict": "safe",
+  "findings": [
+    {
+      "pattern_id": "unpinned_npm_install",
+      "severity": "medium",
+      "category": "supply_chain",
+      "file": "SKILL.md",
+      "line": 9,
+      "match": "**BEFORE RUNNING ANY COMMAND: Run `gmgn-cli config --check`. If exit code is 0, proceed normally. If exit code is 1, ...",
+      "description": "npm install without version pinning"
+    }
+  ],
+  "rules": [
+    "unpinned_npm_install"
+  ],
+  "scanned_at": "2026-12-16T17:48:24.605442+00:00",
+  "summary": "gmgn-narrative: safe \u2014 1 finding(s) in supply_chain",
+  "fresh": true
+}

@@ -1,0 +1,63 @@
+{
+  "bundle_hash": "sha256:0c8185da2f016a31cf6b37b64db072a17b4c6e60619f964d3eaac4e89daf4c00",
+  "scanner_version": "skills-guard-v18",
+  "source": "skills-sh/gmgnai/gmgn-skills/gmgn-holder-analysis",
+  "source_url": "https://github.com/gmgnai/gmgn-skills/tree/a7aa99cc826962d833114aaa4a109772a9f070e6/skills/gmgn-holder-analysis",
+  "trust_level": "community",
+  "verdict": "caution",
+  "findings": [
+    {
+      "pattern_id": "unpinned_npm_install",
+      "severity": "medium",
+      "category": "supply_chain",
+      "file": "SKILL.md",
+      "line": 9,
+      "match": "**BEFORE RUNNING ANY COMMAND: Run `gmgn-cli config --check`. If exit code is 0, proceed normally. If exit code is 1, ...",
+      "description": "npm install without version pinning"
+    },
+    {
+      "pattern_id": "python_subprocess",
+      "severity": "medium",
+      "category": "execution",
+      "file": "analyze.py",
+      "line": 14,
+      "match": "_r = subprocess.run(['gmgn-cli', 'token', 'holders', '--chain', _c,",
+      "description": "Python subprocess execution"
+    },
+    {
+      "pattern_id": "python_subprocess",
+      "severity": "medium",
+      "category": "execution",
+      "file": "analyze.py",
+      "line": 42,
+      "match": "r = subprocess.run(['gmgn-cli'] + args + ['--raw'],",
+      "description": "Python subprocess execution"
+    },
+    {
+      "pattern_id": "invisible_unicode",
+      "severity": "high",
+      "category": "injection",
+      "file": "analyze.py",
+      "line": 754,
+      "match": "U+200D (zero-width joiner)",
+      "description": "invisible unicode character zero-width joiner (possible text hiding/injection)"
+    },
+    {
+      "pattern_id": "invisible_unicode",
+      "severity": "high",
+      "category": "injection",
+      "file": "analyze.py",
+      "line": 756,
+      "match": "U+200D (zero-width joiner)",
+      "description": "invisible unicode character zero-width joiner (possible text hiding/injection)"
+    }
+  ],
+  "rules": [
+    "invisible_unicode",
+    "python_subprocess",
+    "unpinned_npm_install"
+  ],
+  "scanned_at": "2026-12-16T17:48:42.826991+00:00",
+  "summary": "gmgn-holder-analysis: caution \u2014 5 finding(s) in execution, injection, supply_chain",
+  "fresh": true
+}

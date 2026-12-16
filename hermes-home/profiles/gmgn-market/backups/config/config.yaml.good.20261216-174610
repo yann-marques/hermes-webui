@@ -1,0 +1,32 @@
+# Profil Hermes : gmgn-market — sous-agent « Market / Smart money » (lecture seule)
+# Appelé par gmgn-analyst via delegate_task (backend profile_routes).
+# Installé par hermes-profiles/install.sh dans hermes-home/profiles/gmgn-market/.
+_config_version: 59
+
+model:
+  provider: ovh-ai-endpoints
+  default: DeepSeek-V4.1-Flash-1017
+
+providers:
+  ovh-ai-endpoints:
+    name: "OVH AI Endpoints"
+    base_url: "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
+    key_env: OVH_AI_ENDPOINTS_API_KEY   # défini dans le .env du profil
+    api_mode: chat_completions
+    model: DeepSeek-V4.1-Flash-1017
+
+agent:
+  max_turns: 12
+
+# Feuille de l'arbre : ce profil ne délègue pas.
+delegation:
+  orchestrator_enabled: false
+
+platform_toolsets:
+  api_server: [skills, terminal]
+  webhook: [skills, terminal]
+  cli: [skills, terminal]
+
+memory:
+  memory_enabled: false
+  user_profile_enabled: false

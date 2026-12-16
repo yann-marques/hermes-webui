@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "kind": "plugin-check",
+  "update_id": null,
+  "started_at": "2026-12-16T17:36:47.125085+00:00",
+  "steps": [],
+  "venv_rebuild": null,
+  "feature_list": null,
+  "platform": null,
+  "outcome": "ok",
+  "warnings": [],
+  "refusal": null,
+  "plugin_checks": [],
+  "exit_code": 0,
+  "finished_at": "2026-12-16T17:36:47.125107+00:00"
+}

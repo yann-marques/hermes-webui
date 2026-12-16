@@ -1,0 +1,42 @@
+{
+  "version": 5,
+  "desc_limit": 60,
+  "manifest": {
+    "autonomous-ai-agents/DESCRIPTION.md": [
+      1797423021000000000,
+      211,
+      3204,
+      1797442587696984078,
+      "c60a15744ecd672feb6fcce626191da4"
+    ],
+    "autonomous-ai-agents/hermes-agent/SKILL.md": [
+      1797423021000000000,
+      17648,
+      3179,
+      1797442587691483952,
+      "b2429b9c8dc060cb852b6ccb857415a5"
+    ]
+  },
+  "skills": [
+    {
+      "skill_name": "hermes-agent",
+      "category": "autonomous-ai-agents",
+      "frontmatter_name": "hermes-agent",
+      "rel": "autonomous-ai-agents/hermes-agent/SKILL.md",
+      "description": "Use, configure, theme, extend, and orchestrate Hermes Agent.",
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "conditions": {
+        "fallback_for_toolsets": [],
+        "requires_toolsets": [],
+        "fallback_for_tools": [],
+        "requires_tools": [],
+        "session_platforms": []
+      },
+      "requires_apps": []
+    }
+  ]
+}

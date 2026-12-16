@@ -1,0 +1,73 @@
+# Profil Hermes : gmgn-analyst — agent principal (dispatch + décision finale)
+# Bloc 2 du schéma « Pipeline signaux GMGN → agent Hermes → Telegram ».
+# Installé par hermes-profiles/install.sh dans hermes-home/profiles/gmgn-analyst/.
+_config_version: 59
+
+model:
+  provider: ovh-ai-endpoints
+  default: DeepSeek-V4.1-Flash-1017
+
+providers:
+  ovh-ai-endpoints:
+    name: "OVH AI Endpoints"
+    base_url: "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1"
+    key_env: OVH_AI_ENDPOINTS_API_KEY   # défini dans le .env du profil
+    api_mode: chat_completions
+    model: DeepSeek-V4.1-Flash-1017
+
+agent:
+  # OVH (DeepSeek V4.1) n'accepte que low | high | xhigh | max : "medium" (défaut
+  # Hermes) fait renvoyer un stream vide ("Provider returned an empty stream").
+  reasoning_effort: "high"
+  reasoning_overrides:
+    "DeepSeek-V4.1-Flash-1017": "high"
+  # Un signal = une décision. Garde-fou contre les boucles d'outils.
+  max_turns: 20
+
+# Délégation vers les 3 sous-agents (News / Security / Market).
+#
+# Mode actuel : "default" (intégré). Les sous-agents héritent du modèle OVH et
+# des toolsets de ce profil ; leur rôle vient des consignes de SOUL.md.
+#
+# Mode cible : "profile_routes" (plugin officiel advanced-delegation). Chaque
+# sous-agent tourne alors comme son propre profil (SOUL.md, skills, toolsets).
+# Pour l'activer :
+#   docker exec hermes-agent hermes plugins install advanced-delegation --enable
+#   docker exec hermes-agent hermes -p gmgn-analyst config set delegation.backend profile_routes
+delegation:
+  backend: default
+  max_concurrent_children: 3
+  max_spawn_depth: 1          # les sous-agents ne délèguent pas à leur tour
+  max_iterations: 12          # tours d'outils max par sous-agent
+  reasoning_effort: "low"     # sous-agents rapides (valeur acceptée par OVH)
+  child_timeout_seconds: 90   # sous-agent bloqué → arrêté, décision partial
+  subagent_auto_approve: false  # commande dangereuse → refusée automatiquement
+  backends:
+    profile_routes:
+      profiles:
+        - name: gmgn-news
+          description: "News / Social : X, site officiel, narratif du token. Lecture seule."
+        - name: gmgn-security
+          description: "Sécurité on-chain : contrat, holders, dev (gmgn-token). Lecture seule."
+        - name: gmgn-market
+          description: "Marché & smart money : prix, volume, liquidité, wallets suivis (gmgn-market, gmgn-track). Lecture seule."
+
+# En mode "default", les sous-agents héritent de ces toolsets : ils doivent
+# donc couvrir web (News) + skills/terminal (gmgn-cli). Avec profile_routes,
+# ce profil peut se limiter à [delegation, todo].
+# gmgn-cli lit GMGN_API_KEY dans l'environnement. Hermes retire les secrets
+# (…KEY, …TOKEN) de l'environnement du terminal, sauf ceux listés ici.
+# GMGN_PRIVATE_KEY n'est volontairement jamais transmis : sans elle, swap/ordres
+# sont impossibles (lecture seule garantie côté API).
+terminal:
+  env_passthrough: [GMGN_API_KEY]
+
+platform_toolsets:
+  api_server: [delegation, skills, terminal, web, todo]
+  webhook: [delegation, skills, terminal, web, todo]
+  cli: [delegation, skills, terminal, web, todo]
+
+memory:
+  # Chaque décision doit être indépendante : pas de mémoire entre signaux.
+  memory_enabled: false
+  user_profile_enabled: false

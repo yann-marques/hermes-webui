@@ -1,0 +1,63 @@
+_config_version: 59
+model:
+  provider: ovh-ai-endpoints
+  default: DeepSeek-V4.1-Flash-1017
+providers:
+  ovh-ai-endpoints:
+    name: OVH AI Endpoints
+    base_url: https://oai.endpoints.kepler.ai.cloud.ovh.net/v1
+    key_env: OVH_AI_ENDPOINTS_API_KEY
+    api_mode: chat_completions
+    model: DeepSeek-V4.1-Flash-1017
+agent:
+  reasoning_effort: low
+  reasoning_overrides:
+    DeepSeek-V4.1-Flash-1017: high
+  max_turns: 20
+delegation:
+  backend: default
+  max_concurrent_children: 3
+  max_spawn_depth: 1
+  max_iterations: 12
+  reasoning_effort: low
+  child_timeout_seconds: 90
+  subagent_auto_approve: false
+  backends:
+    profile_routes:
+      profiles:
+      - name: gmgn-news
+        description: 'News / Social : X, site officiel, narratif du token. Lecture
+          seule.'
+      - name: gmgn-security
+        description: 'Sécurité on-chain : contrat, holders, dev (gmgn-token). Lecture
+          seule.'
+      - name: gmgn-market
+        description: 'Marché & smart money : prix, volume, liquidité, wallets suivis
+          (gmgn-market, gmgn-track). Lecture seule.'
+platform_toolsets:
+  api_server:
+  - delegation
+  - skills
+  - terminal
+  - web
+  - todo
+  webhook:
+  - delegation
+  - skills
+  - terminal
+  - web
+  - todo
+  cli:
+  - delegation
+  - skills
+  - terminal
+  - web
+  - todo
+memory:
+  memory_enabled: false
+  user_profile_enabled: false
+_default_plugins_installed:
+- google
+- hermes-mobile-app-connector
+- qqbot
+- weixin

@@ -1,0 +1,20 @@
+[
+  {
+    "pid": 4378,
+    "create_time": 1797443404.94,
+    "purpose": "cli",
+    "install": "351f81cc0628",
+    "spawner_pid": null,
+    "spawner_create": null,
+    "registered_at": 1797443407.206697,
+    "argv": "hermes -z Test technique, ignore la proc\u00e9dure GMGN : d\u00e9l\u00e8gue \u00e0 UN seul sous-agent la t\u00e2che \"r\u00e9ponds exactement PONG\" puis r\u00e9ponds avec ce que le sous-agent a renvoy\u00e9, rien d autre.",
+    "host": "",
+    "port": null,
+    "profile": "",
+    "hermes_home": "/home/hermes/.hermes/profiles/gmgn-analyst",
+    "isolated": false,
+    "boot_start": 79495.94,
+    "spawner_boot": null,
+    "boot_id": "acf104e5-97c0-437c-b21b-7f7a1e45ea97"
+  }
+]

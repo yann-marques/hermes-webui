@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "kind": "plugin-check",
+  "update_id": null,
+  "started_at": "2026-12-16T17:37:48.770103+00:00",
+  "steps": [],
+  "venv_rebuild": null,
+  "feature_list": null,
+  "platform": null,
+  "outcome": "ok",
+  "warnings": [],
+  "refusal": null,
+  "plugin_checks": [
+    {
+      "name": "google",
+      "class": "catalog",
+      "current": "b39209a8450d8c67adcc25a6f988574574681da1",
+      "latest": "b39209a8450d8c67adcc25a6f988574574681da1",
+      "update_available": false,
+      "needs_fixing": null,
+      "min_hermes": ">=0.23.6",
+      "reason": ""
+    },
+    {
+      "name": "hermes-mobile-app-connector",
+      "class": "catalog",
+      "current": "b9edfe2e231aa896917703dc7c968cf51a7ac322",
+      "latest": "b9edfe2e231aa896917703dc7c968cf51a7ac322",
+      "update_available": false,
+      "needs_fixing": null,
+      "min_hermes": ">=0.23.6",
+      "reason": ""
+    }
+  ],
+  "exit_code": 0,
+  "finished_at": "2026-12-16T17:37:48.770143+00:00"
+}

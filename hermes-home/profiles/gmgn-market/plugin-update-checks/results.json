@@ -1,0 +1,32 @@
+[
+  {
+    "name": "google",
+    "class": "catalog",
+    "current": "b39209a8450d8c67adcc25a6f988574574681da1",
+    "latest": "b39209a8450d8c67adcc25a6f988574574681da1",
+    "update_available": false,
+    "needs_fixing": null,
+    "min_hermes": ">=0.23.6",
+    "reason": "",
+    "checked_install": {
+      "source": "https://github.com/NousResearch/hermes-official-plugins#google",
+      "revision": "b39209a8450d8c67adcc25a6f988574574681da1",
+      "pinned": true
+    }
+  },
+  {
+    "name": "hermes-mobile-app-connector",
+    "class": "catalog",
+    "current": "b9edfe2e231aa896917703dc7c968cf51a7ac322",
+    "latest": "b9edfe2e231aa896917703dc7c968cf51a7ac322",
+    "update_available": false,
+    "needs_fixing": null,
+    "min_hermes": ">=0.23.6",
+    "reason": "",
+    "checked_install": {
+      "source": "https://github.com/NousResearch/hermes-official-plugins#hermes-mobile-app-connector",
+      "revision": "b9edfe2e231aa896917703dc7c968cf51a7ac322",
+      "pinned": true
+    }
+  }
+]

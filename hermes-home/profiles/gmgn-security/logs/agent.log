@@ -1,0 +1,158 @@
+2026-12-16 17:37:18,925 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:37:18,926 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:37:18,928 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:37:18,969 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:37:18,971 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:37:18,973 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:37:18,977 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:37:18,978 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:37:18,981 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:37:18,983 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:37:18,989 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:37:18,989 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:37:18,993 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:37:19,004 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:37:19,014 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:37:19,017 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:37:19,021 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:37:19,022 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:37:19,023 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:37:19,024 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:37:19,025 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:37:19,026 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:37:19,027 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:37:19,029 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:37:19,030 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:37:19,031 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:37:19,033 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:37:19,034 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:37:19,035 INFO hermes_cli.plugins: Plugin discovery complete: 56 found, 54 enabled
+2026-12-16 17:37:25,200 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:37:25,201 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:37:25,203 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:37:25,247 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:37:25,249 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:37:25,250 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:37:25,255 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:37:25,257 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:37:25,259 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:37:25,261 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:37:25,267 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:37:25,267 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:37:25,271 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:37:25,282 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:37:25,292 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:37:25,295 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:37:25,299 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:37:25,300 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:37:25,301 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:37:25,302 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:37:25,303 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:37:25,304 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:37:25,305 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:37:25,306 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:37:25,307 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:37:25,308 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:37:25,309 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:37:25,311 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:37:25,332 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:37:25,357 INFO hermes_cli.plugins: Plugin discovery complete: 57 found, 55 enabled
+2026-12-16 17:37:30,485 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:37:30,486 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:37:30,487 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:37:30,527 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:37:30,529 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:37:30,531 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:37:30,535 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:37:30,536 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:37:30,538 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:37:30,541 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:37:30,546 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:37:30,546 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:37:30,550 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:37:30,561 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:37:30,570 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:37:30,574 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:37:30,577 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:37:30,578 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:37:30,579 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:37:30,580 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:37:30,581 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:37:30,582 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:37:30,583 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:37:30,583 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:37:30,585 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:37:30,586 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:37:30,587 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:37:30,588 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:37:30,622 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:37:30,646 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:37:30,664 INFO hermes_cli.plugins: Plugin discovery complete: 58 found, 56 enabled
+2026-12-16 17:37:35,650 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:37:35,651 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:37:35,652 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:37:35,692 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:37:35,694 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:37:35,696 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:37:35,700 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:37:35,702 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:37:35,704 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:37:35,707 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:37:35,712 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:37:35,712 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:37:35,716 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:37:35,727 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:37:35,736 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:37:35,740 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:37:35,743 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:37:35,744 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:37:35,746 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:37:35,747 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:37:35,748 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:37:35,749 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:37:35,750 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:37:35,751 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:37:35,752 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:37:35,753 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:37:35,754 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:37:35,755 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:37:35,803 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:37:35,828 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:37:35,847 INFO hermes_cli.plugin_capabilities: capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:37:35,860 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:38:04,425 INFO hermes_cli.boot_bootstrap: home maintenance: code changed to e84079c39520, running steps
+2026-12-16 17:48:38,574 WARNING tools.skills_hub: SKILL.md links outside the skill directory; installing without it: ../../docs/workflow-token-research.md
+2026-12-16 17:48:38,575 WARNING tools.skills_hub: SKILL.md links outside the skill directory; installing without it: ../../docs/workflow-project-deep-report.md
+2026-12-16 17:48:38,576 WARNING tools.skills_hub: SKILL.md links outside the skill directory; installing without it: ../../docs/workflow-risk-warning.md
+2026-12-16 17:48:38,849 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:48:38,851 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:48:38,852 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:48:38,895 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:48:38,985 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:48:38,988 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:48:38,992 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:48:38,994 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:48:38,997 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:48:38,999 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:48:39,005 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:48:39,005 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:48:39,009 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:48:39,270 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:48:39,279 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:48:39,282 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:48:39,285 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:48:39,289 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:48:39,291 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:48:39,293 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:48:39,300 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:48:39,302 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:48:39,303 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:48:39,305 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:48:39,307 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:48:39,308 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:48:39,309 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:48:39,313 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:48:39,315 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 54 enabled
+2026-12-16 22:29:08,334 WARNING tools.skills_hub: SKILL.md links outside the skill directory; installing without it: ../../docs/workflow-token-research.md
+2026-12-16 22:29:08,335 WARNING tools.skills_hub: SKILL.md links outside the skill directory; installing without it: ../../docs/workflow-project-deep-report.md
+2026-12-16 22:29:08,335 WARNING tools.skills_hub: SKILL.md links outside the skill directory; installing without it: ../../docs/workflow-risk-warning.md

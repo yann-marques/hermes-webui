@@ -1,0 +1,50 @@
+{
+  "gmgn-callout": {
+    "archived_at": null,
+    "created_at": "2026-12-16T17:48:28.511281+00:00",
+    "created_by": "installed",
+    "first_seen_at": null,
+    "last_patched_at": null,
+    "last_reused_patch_generation": 0,
+    "last_used_at": null,
+    "last_viewed_at": null,
+    "patch_count": 0,
+    "patch_generation": 0,
+    "pinned": false,
+    "state": "active",
+    "use_count": 0,
+    "view_count": 0
+  },
+  "gmgn-callout-score": {
+    "archived_at": null,
+    "created_at": "2026-12-16T17:48:32.338936+00:00",
+    "created_by": "installed",
+    "first_seen_at": null,
+    "last_patched_at": null,
+    "last_reused_patch_generation": 0,
+    "last_used_at": null,
+    "last_viewed_at": null,
+    "patch_count": 0,
+    "patch_generation": 0,
+    "pinned": false,
+    "state": "active",
+    "use_count": 0,
+    "view_count": 0
+  },
+  "gmgn-narrative": {
+    "archived_at": null,
+    "created_at": "2026-12-16T17:48:24.625504+00:00",
+    "created_by": "installed",
+    "first_seen_at": null,
+    "last_patched_at": null,
+    "last_reused_patch_generation": 0,
+    "last_used_at": null,
+    "last_viewed_at": null,
+    "patch_count": 0,
+    "patch_generation": 0,
+    "pinned": false,
+    "state": "active",
+    "use_count": 0,
+    "view_count": 0
+  }
+}

@@ -85,6 +85,7 @@ plugins:
 # Model Configuration
 # =============================================================================
   enabled:
+    - advanced-delegation
     - google
     - hermes-mobile-app-connector
     - qqbot
@@ -1430,6 +1431,7 @@ agent:
 # Gateway Lifecycle
 # =============================================================================
 gateway:
+  multiplex_profiles: true
   # Loopback port of the private listener the CLI, TUI and Desktop use when the
   # Webapp is off. 0 = ephemeral. Pin it for an SSH PermitOpen rule or an OS
   # sandbox that allows only known loopback ports.

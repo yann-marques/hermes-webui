@@ -1,0 +1,465 @@
+2026-12-16 17:36:34,653 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:36:34,654 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:36:34,655 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:36:34,695 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:36:34,697 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:36:34,698 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:36:34,702 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:36:34,704 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:36:34,706 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:36:34,709 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:36:34,714 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:36:34,714 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:36:34,718 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:36:34,729 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:36:34,738 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:36:34,742 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:36:34,745 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:36:34,747 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:36:34,748 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:36:34,749 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:36:34,750 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:36:34,751 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:36:34,752 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:36:34,753 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:36:34,754 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:36:34,755 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:36:34,756 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:36:34,757 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:36:34,757 INFO hermes_cli.plugins: Plugin discovery complete: 56 found, 54 enabled
+2026-12-16 17:36:40,191 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:36:40,193 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:36:40,194 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:36:40,234 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:36:40,236 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:36:40,238 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:36:40,242 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:36:40,244 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:36:40,247 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:36:40,249 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:36:40,255 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:36:40,255 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:36:40,259 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:36:40,271 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:36:40,281 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:36:40,285 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:36:40,288 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:36:40,290 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:36:40,291 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:36:40,292 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:36:40,293 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:36:40,294 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:36:40,295 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:36:40,296 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:36:40,297 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:36:40,298 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:36:40,299 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:36:40,300 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:36:40,319 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:36:40,343 INFO hermes_cli.plugins: Plugin discovery complete: 57 found, 55 enabled
+2026-12-16 17:36:44,774 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:36:44,775 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:36:44,777 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:36:44,823 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:36:44,825 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:36:44,828 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:36:44,832 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:36:44,834 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:36:44,837 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:36:44,839 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:36:44,845 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:36:44,846 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:36:44,850 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:36:44,861 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:36:44,872 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:36:44,875 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:36:44,879 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:36:44,880 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:36:44,881 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:36:44,883 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:36:44,884 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:36:44,885 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:36:44,886 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:36:44,887 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:36:44,888 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:36:44,889 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:36:44,890 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:36:44,891 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:36:44,927 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:36:44,954 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:36:44,972 INFO hermes_cli.plugins: Plugin discovery complete: 58 found, 56 enabled
+2026-12-16 17:36:49,507 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:36:49,509 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:36:49,510 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:36:49,552 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:36:49,554 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:36:49,556 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:36:49,560 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:36:49,562 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:36:49,564 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:36:49,567 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:36:49,572 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:36:49,572 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:36:49,576 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:36:49,587 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:36:49,598 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:36:49,602 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:36:49,605 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:36:49,607 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:36:49,608 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:36:49,609 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:36:49,610 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:36:49,611 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:36:49,612 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:36:49,613 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:36:49,615 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:36:49,616 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:36:49,617 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:36:49,618 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:36:49,891 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:36:49,916 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:36:49,935 INFO hermes_cli.plugin_capabilities: capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:36:49,948 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:37:53,807 INFO hermes_cli.boot_bootstrap: home maintenance: code changed to e84079c39520, running steps
+2026-12-16 17:38:22,316 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:38:22,318 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:38:22,319 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:38:22,361 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:38:22,365 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:38:22,367 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:38:22,370 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:38:22,372 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:38:22,375 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:38:22,378 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:38:22,383 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:38:22,383 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:38:22,386 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:38:22,601 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:38:22,610 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:38:22,613 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:38:22,616 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:38:22,620 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:38:22,622 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:38:22,623 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:38:22,634 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:38:22,635 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:38:22,637 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:38:22,638 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:38:22,640 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:38:22,641 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:38:22,643 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:38:22,649 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:38:22,696 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:22,722 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:22,742 INFO hermes_cli.plugin_capabilities: capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:22,756 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:38:24,607 INFO tools.registry: check_fn _a2a_tools_available returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,608 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,608 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,616 INFO tools.registry: check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,617 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,626 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,631 INFO tools.registry: check_fn has_paired_device returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,631 INFO tools.registry: check_fn can_update_reminders returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,650 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'OVH AI Endpoints' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-12-16 17:38:24,652 INFO agent.auxiliary_client: Vision auto-detect: using main provider ovh-ai-endpoints (DeepSeek-V4.1-Flash-1017)
+2026-12-16 17:38:24,659 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-16 17:38:24,661 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,662 INFO tools.registry: check_fn _check_xai_video_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:24,667 WARNING agent.auxiliary_client: resolve_provider_client: named custom provider 'OVH AI Endpoints' has no resolvable api_key — request will be sent with placeholder no-key-required and will 401 on auth-required endpoints
+2026-12-16 17:38:24,667 INFO agent.auxiliary_client: Vision auto-detect: using main provider ovh-ai-endpoints (DeepSeek-V4.1-Flash-1017)
+2026-12-16 17:38:24,689 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-16 17:38:24,691 INFO tools.registry: check_fn check_x_search_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:38:25,578 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:38:25,579 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:38:25,580 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:38:25,621 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:38:25,622 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:38:25,624 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:38:25,627 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:38:25,629 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:38:25,631 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:38:25,633 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:38:25,639 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:38:25,639 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:38:25,642 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:38:25,653 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:38:25,661 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:38:25,664 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:38:25,668 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:38:25,669 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:38:25,670 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:38:25,670 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:38:25,671 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:38:25,672 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:38:25,672 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:38:25,673 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:38:25,674 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:38:25,675 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:38:25,675 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:38:25,676 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:38:25,726 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:25,754 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:25,775 INFO hermes_cli.plugin_capabilities: capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:25,788 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:38:25,887 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:38:25,888 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:38:25,889 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:38:25,926 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:38:25,928 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:38:25,929 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:38:25,933 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:38:25,934 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:38:25,936 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:38:25,938 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:38:25,943 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:38:25,943 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:38:25,946 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:38:25,957 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:38:25,965 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:38:25,968 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:38:25,972 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:38:25,972 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:38:25,973 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:38:25,974 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:38:25,975 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:38:25,976 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:38:25,976 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:38:25,977 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:38:25,978 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:38:25,978 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:38:25,979 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:38:25,980 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:38:26,027 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,051 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,069 INFO hermes_cli.plugin_capabilities: capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,082 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:38:26,168 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:38:26,169 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:38:26,170 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:38:26,207 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:38:26,209 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:38:26,210 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:38:26,214 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:38:26,215 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:38:26,217 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:38:26,219 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:38:26,224 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:38:26,224 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:38:26,227 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:38:26,237 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:38:26,246 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:38:26,249 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:38:26,252 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:38:26,253 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:38:26,254 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:38:26,255 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:38:26,256 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:38:26,256 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:38:26,257 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:38:26,258 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:38:26,259 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:38:26,259 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:38:26,260 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:38:26,261 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:38:26,308 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,334 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,353 INFO hermes_cli.plugin_capabilities: capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,365 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:38:26,453 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:38:26,454 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:38:26,455 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:38:26,496 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:38:26,497 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:38:26,499 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:38:26,503 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:38:26,505 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:38:26,507 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:38:26,509 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:38:26,515 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:38:26,516 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:38:26,519 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:38:26,530 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:38:26,540 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:38:26,544 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:38:26,548 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:38:26,549 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:38:26,550 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:38:26,550 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:38:26,551 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:38:26,552 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:38:26,553 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:38:26,554 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:38:26,555 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:38:26,555 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:38:26,556 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:38:26,557 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:38:26,609 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,635 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,654 INFO hermes_cli.plugin_capabilities: capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:38:26,666 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:46:55,357 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=Thread-81 (_run_agent_streaming):281473464267040 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:46:55,498 WARNING hermes_cli.runtime_provider: custom provider 'OVH AI Endpoints': key_env OVH_AI_ENDPOINTS_API_KEY is set but the variable is empty/unset — unless another credential is configured for it, the request carries the placeholder no-key-required and the endpoint will reject it
+2026-12-16 17:46:55,502 INFO tools.deferral: tool_search activated (tier 1): 7 core/visible tools kept, 2 deferred (~733 tokens), listing full (budget ~4000 tokens)
+2026-12-16 17:46:55,522 WARNING hermes_cli.runtime_provider: custom provider 'OVH AI Endpoints': key_env OVH_AI_ENDPOINTS_API_KEY is set but the variable is empty/unset — unless another credential is configured for it, the request carries the placeholder no-key-required and the endpoint will reject it
+2026-12-16 17:46:56,042 INFO [3f554c2d8dea] agent.turn_context: conversation turn: session=3f554c2d8dea model=DeepSeek-V4.1-Flash-1017 provider=custom platform=webui history=0 msg='[Workspace::v1: /workspace] bonjour'
+2026-12-16 17:46:56,190 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-86 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:46:56,320 WARNING agent.stream_diag: Stream drop on attempt 1/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.16s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:46:56,320 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-86 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:46:57,329 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-86 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:46:57,467 WARNING agent.stream_diag: Stream drop on attempt 2/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.14s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:46:57,467 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-86 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:46:59,474 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-86 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:46:59,626 WARNING agent.stream_diag: Stream exhausted on attempt 3/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.15s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:46:59,627 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-86 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:46:59,636 WARNING [3f554c2d8dea] agent.conversation_loop: API call failed (attempt 1/3) error_type=EmptyStreamError thread=Thread-81 (_run_agent_streaming):281473464267040 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 summary=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:46:59,642 WARNING [3f554c2d8dea] agent.conversation_loop: Retrying API call in 2.5409383871379316s (attempt 1/3) thread=Thread-81 (_run_agent_streaming):281473464267040 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 policy=default error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:47:02,298 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-87 (_run):281473551888672 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:02,509 WARNING agent.stream_diag: Stream drop on attempt 1/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.21s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:47:02,510 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-87 (_run):281473551888672 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:03,514 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-87 (_run):281473551888672 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:03,714 WARNING agent.stream_diag: Stream drop on attempt 2/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.20s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:47:03,714 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-87 (_run):281473551888672 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:05,717 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-87 (_run):281473551888672 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:05,961 WARNING agent.stream_diag: Stream exhausted on attempt 3/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.24s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:47:05,962 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-87 (_run):281473551888672 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:05,967 WARNING [3f554c2d8dea] agent.conversation_loop: API call failed (attempt 2/3) error_type=EmptyStreamError thread=Thread-81 (_run_agent_streaming):281473464267040 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 summary=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:47:05,967 WARNING [3f554c2d8dea] agent.conversation_loop: Retrying API call in 5.378189515019388s (attempt 2/3) thread=Thread-81 (_run_agent_streaming):281473464267040 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 policy=default error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:47:11,474 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-90 (_run):281473472721184 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:11,574 WARNING agent.stream_diag: Stream drop on attempt 1/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.10s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:47:11,575 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-90 (_run):281473472721184 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:12,582 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-90 (_run):281473472721184 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:12,760 WARNING agent.stream_diag: Stream drop on attempt 2/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.18s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:47:12,761 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-90 (_run):281473472721184 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:14,769 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-90 (_run):281473472721184 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:14,864 WARNING agent.stream_diag: Stream exhausted on attempt 3/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.10s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:47:14,865 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-90 (_run):281473472721184 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:47:14,866 WARNING [3f554c2d8dea] agent.conversation_loop: API call failed (attempt 3/3) error_type=EmptyStreamError thread=Thread-81 (_run_agent_streaming):281473464267040 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 summary=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:47:14,891 ERROR [3f554c2d8dea] agent.conversation_loop: API call failed after 3 retries. Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). | provider=custom model=DeepSeek-V4.1-Flash-1017 msgs=2 tokens=~4,606
+2026-12-16 17:49:59,994 INFO tui_gateway.ws: ws accepted peer=127.0.0.1:51914
+2026-12-16 17:50:00,345 INFO tools.registry: check_fn has_paired_device returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,346 INFO tools.registry: check_fn can_update_reminders returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,413 INFO tools.deferral: tool_search activated (tier 1): 7 core/visible tools kept, 2 deferred (~733 tokens), listing full (budget ~4000 tokens)
+2026-12-16 17:50:00,414 INFO tools.registry: check_fn _a2a_tools_available returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,415 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,416 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,419 INFO tools.registry: check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,420 INFO tools.registry: check_fn check_discord_tool_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,422 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,435 INFO agent.auxiliary_client: Vision auto-detect: using main provider ovh-ai-endpoints (DeepSeek-V4.1-Flash-1017)
+2026-12-16 17:50:00,445 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-16 17:50:00,446 INFO tools.registry: check_fn check_video_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,447 INFO tools.registry: check_fn _check_xai_video_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,453 INFO agent.auxiliary_client: Vision auto-detect: using main provider ovh-ai-endpoints (DeepSeek-V4.1-Flash-1017)
+2026-12-16 17:50:00,454 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-16 17:50:00,456 INFO tools.registry: check_fn check_x_search_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:50:00,473 WARNING hermes_state: projects.db: database directory is on a cross-VM filesystem (virtiofs/9p — typical for Docker Desktop / OrbStack / Podman host bind mounts). SQLite WAL shared-memory is not coherent across the VM boundary and can silently corrupt the database, so journal_mode=DELETE is used instead. To restore WAL concurrency, move the database onto a native volume (e.g. a named Docker volume) instead of a host bind mount. This message fires once per process per database.
+2026-12-16 17:50:00,541 INFO gateway.run: inbound message: platform=local user=h:39124a2730 chat=h:aa4c6fe659 msg_len=21 reply_to_id=None
+2026-12-16 17:50:00,650 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=hermes-gateway_8:281473187836192 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:50:00,812 INFO [local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e] agent.turn_context: conversation turn: session=local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e model=DeepSeek-V4.1-Flash-1017 provider=custom platform=cli history=0 msg='Réponds juste: OK ovh'
+2026-12-16 17:50:00,908 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-10 (_run):281472596046112 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:50:01,167 INFO agent.stream_diag: Turn timing: session=local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e received=0 admitted=3 claimed=33 inbound=43 resolved=49 session_loaded=53 prepared=56 worker_start=61 agent_ready=190 prompt_start=275 prompt_built=350 http_send=409 headers=517 first_chunk=666 first_delta=668 (ms since received) session_load_ms=1 rows=0 agent_build_ms=112 agent=built history_ms=1 history_rows=0 first_output=reasoning prompt_build_ms=75
+2026-12-16 17:50:01,530 INFO [local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e] agent.conversation_loop: API call #1: model=DeepSeek-V4.1-Flash-1017 provider=custom in=7499 out=132 total=7631 latency=0.6s id=chatcmpl-6cefc13e hdr=0.11s ttfb=0.26s ttft=0.26s first=reasoning
+2026-12-16 17:50:01,534 INFO [local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e] agent.prompt_cache_lifecycle.warmer: prompt cache warming stopped: cache window not guaranteed warm (refreshes=0, spent=$0.0000)
+2026-12-16 17:50:01,588 INFO [local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e] agent.conversation_loop: Turn ended: reason=text_response(finish_reason=stop) model=DeepSeek-V4.1-Flash-1017 api_calls=1/20 budget=1/20 tool_turns=0 last_msg_role=assistant response_len=6 session=local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e
+2026-12-16 17:50:01,631 INFO gateway.run: response ready: platform=local chat=local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e session=agent:gmgn-analyst:local:dm:local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e time=1.1s api_calls=1 response=6 chars
+2026-12-16 17:50:01,661 INFO gateway.platforms.base: [Local] Sending response (6 chars) to local-d66b419e07062a8dfce30331986041c3fede9c255bf4da9f0214854a3cc07b9e
+2026-12-16 17:50:01,672 INFO tui_gateway.ws: ws closed peer=127.0.0.1:51914 reason=client_disconnect(code=1000,reason=) messages=4 parse_errors=0 dispatch_crashes=0 send_failures=0 reaped_sessions=0 detached_sessions=0
+2026-12-16 17:50:07,698 INFO tui_gateway.ws: ws accepted peer=127.0.0.1:47854
+2026-12-16 17:50:08,019 INFO gateway.run: inbound message: platform=local user=h:39124a2730 chat=h:cfe523f62a msg_len=170 reply_to_id=None
+2026-12-16 17:50:08,044 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=hermes-gateway_4:281472796057888 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:50:08,058 INFO [local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8] agent.turn_context: conversation turn: session=local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8 model=DeepSeek-V4.1-Flash-1017 provider=custom platform=cli history=0 msg='Test technique, ignore la procédure GMGN : délègue à UN seul sous-agent la tâche...'
+2026-12-16 17:50:08,084 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-11 (_run):281472562229536 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:50:08,332 INFO agent.stream_diag: Turn timing: session=local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8 received=0 admitted=3 claimed=8 inbound=15 resolved=19 session_loaded=22 prepared=22 worker_start=24 agent_ready=44 prompt_start=53 prompt_built=74 http_send=80 headers=169 first_chunk=326 first_delta=328 (ms since received) session_load_ms=1 rows=0 agent_build_ms=9 agent=built history_ms=0 history_rows=0 first_output=reasoning prompt_build_ms=20
+2026-12-16 17:50:09,077 INFO [local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8] agent.conversation_loop: API call #1: model=DeepSeek-V4.1-Flash-1017 provider=custom in=7540 out=200 total=7740 latency=1.0s id=chatcmpl-af564df3 hdr=0.09s ttfb=0.25s ttft=0.25s first=reasoning
+2026-12-16 17:50:09,077 INFO [local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8] agent.prompt_cache_lifecycle.warmer: prompt cache warming stopped: cache window not guaranteed warm (refreshes=0, spent=$0.0000)
+2026-12-16 17:50:09,121 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=ThreadPoolExecutor-0_0:281472562229536 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:50:09,132 INFO tools.deferral: tool_search activated (tier 1): 6 core/visible tools kept, 2 deferred (~733 tokens), listing full (budget ~4000 tokens)
+2026-12-16 17:50:09,144 INFO agent.subagents.spawn: delegate_task: async delivery unsupported on this session runtime; running the batch synchronously instead.
+2026-12-16 17:50:09,158 INFO [20261216_175009_ee2770] agent.turn_context: conversation turn: session=20261216_175009_ee2770 model=DeepSeek-V4.1-Flash-1017 provider=custom platform=subagent history=0 msg='CONTEXT: Test technique de délégation. Aucune donnée de token, aucun outil à uti...'
+2026-12-16 17:50:09,187 INFO [20261216_175009_ee2770] run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=ThreadPoolExecutor-1_0:281472570683680 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:50:09,435 INFO [20261216_175009_ee2770] agent.conversation_loop: API call #1: model=DeepSeek-V4.1-Flash-1017 provider=custom in=5140 out=4 total=5144 latency=0.2s id=chatcmpl-458f33b4 hdr=0.10s ttfb=0.24s ttft=0.24s first=text
+2026-12-16 17:50:09,436 INFO [20261216_175009_ee2770] agent.prompt_cache_lifecycle.warmer: [subagent-0] prompt cache warming stopped: cache window not guaranteed warm (refreshes=0, spent=$0.0000)
+2026-12-16 17:50:09,454 INFO [20261216_175009_ee2770] agent.conversation_loop: Turn ended: reason=text_response(finish_reason=stop) model=DeepSeek-V4.1-Flash-1017 api_calls=1/12 budget=1/12 tool_turns=0 last_msg_role=assistant response_len=4 session=20261216_175009_ee2770
+2026-12-16 17:50:09,465 INFO run_agent: OpenAI client closed (agent_close, shared=True, tcp_force_closed=0) thread=ThreadPoolExecutor-0_0:281472562229536 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:50:09,465 INFO run_agent: OpenAI client closed (agent_close, shared=False, tcp_force_closed=0) thread=ThreadPoolExecutor-0_0:281472562229536 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:50:09,467 INFO hermes_cli.mem_trim: memory trim: reason=agent close malloc_trim=1 collected=False rss_kib=596968->570036 rss_anon_kib=569700->542768 threads=46 duration_ms=1.9
+2026-12-16 17:50:09,490 INFO [local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8] agent.tool_executor: tool delegate_task completed (0.39s, 988 chars)
+2026-12-16 17:50:09,811 INFO [local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8] agent.conversation_loop: API call #2: model=DeepSeek-V4.1-Flash-1017 provider=custom in=7991 out=4 total=7995 latency=0.3s id=chatcmpl-fb142dbc hdr=0.11s ttfb=0.27s ttft=0.29s first=text
+2026-12-16 17:50:09,837 INFO [local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8] agent.conversation_loop: Turn ended: reason=text_response(finish_reason=stop) model=DeepSeek-V4.1-Flash-1017 api_calls=2/20 budget=2/20 tool_turns=1 last_msg_role=assistant response_len=4 session=local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8
+2026-12-16 17:50:09,866 INFO gateway.run: response ready: platform=local chat=local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8 session=agent:gmgn-analyst:local:dm:local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8 time=1.8s api_calls=2 response=4 chars
+2026-12-16 17:50:09,937 INFO gateway.platforms.base: [Local] Sending response (4 chars) to local-261e1c760290335b950e434a876ef9767fa4ee90962b0b5193dcf8b725f08eb8
+2026-12-16 17:50:09,944 INFO tui_gateway.ws: ws closed peer=127.0.0.1:47854 reason=client_disconnect(code=1000,reason=) messages=4 parse_errors=0 dispatch_crashes=0 send_failures=0 reaped_sessions=0 detached_sessions=0
+2026-12-16 17:51:20,297 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-16 17:51:23,436 INFO hermes_state: read pool stats for /home/hermeswebui/.hermes/profiles/gmgn-analyst/state.db: reads=0 peak_in_use=0/8 waits=0 wait_total=0.000s wait_max=0.000s waits_unserved=0 writer_reads=37
+2026-12-16 17:51:23,446 INFO [3f554c2d8dea] agent.turn_context: conversation turn: session=3f554c2d8dea model=DeepSeek-V4.1-Flash-1017 provider=custom platform=webui history=2 msg='[Workspace::v1: /workspace] bonjour again'
+2026-12-16 17:51:23,466 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-124 (_run):281473430450464 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:23,563 WARNING agent.stream_diag: Stream drop on attempt 1/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.10s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:51:23,563 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-124 (_run):281473430450464 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:24,569 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-124 (_run):281473430450464 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:24,672 WARNING agent.stream_diag: Stream drop on attempt 2/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.10s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:51:24,672 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-124 (_run):281473430450464 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:26,678 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-124 (_run):281473430450464 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:26,776 WARNING agent.stream_diag: Stream exhausted on attempt 3/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.10s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:51:26,776 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-124 (_run):281473430450464 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:26,780 WARNING [3f554c2d8dea] agent.conversation_loop: API call failed (attempt 1/3) error_type=EmptyStreamError thread=Thread-122 (_run_agent_streaming):281473585705248 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 summary=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:51:26,780 WARNING [3f554c2d8dea] agent.conversation_loop: Retrying API call in 2.463864059253897s (attempt 1/3) thread=Thread-122 (_run_agent_streaming):281473585705248 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 policy=default error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:51:29,434 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-125 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:29,568 WARNING agent.stream_diag: Stream drop on attempt 1/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.13s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:51:29,569 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-125 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:30,581 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-125 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:30,696 WARNING agent.stream_diag: Stream drop on attempt 2/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.12s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:51:30,699 INFO run_agent: OpenAI client closed (stream_retry_cleanup, shared=False, tcp_force_closed=0) thread=Thread-125 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:32,703 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-125 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:32,862 WARNING agent.stream_diag: Stream exhausted on attempt 3/3 — retrying. subagent_id=- depth=0 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 error_type=EmptyStreamError error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response). chain=EmptyStreamError(Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).) http_status=200 bytes=0 chunks=0 elapsed=0.16s ttfb=- serving_provider=- finish_reason_seen=False upstream=[via=1.1 kong/3.9.5, 1.1 kong/3.9.5 server=kong/3.9.5]
+2026-12-16 17:51:32,862 INFO run_agent: OpenAI client closed (stream_error_cleanup, shared=False, tcp_force_closed=0) thread=Thread-125 (_run):281473308684576 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:32,869 WARNING [3f554c2d8dea] agent.conversation_loop: API call failed (attempt 2/3) error_type=EmptyStreamError thread=Thread-122 (_run_agent_streaming):281473585705248 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 summary=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:51:32,870 WARNING [3f554c2d8dea] agent.conversation_loop: Retrying API call in 5.867309946669857s (attempt 2/3) thread=Thread-122 (_run_agent_streaming):281473585705248 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017 policy=default error=Provider returned an empty stream with no finish_reason (possible upstream error or malformed SSE response).
+2026-12-16 17:51:34,120 INFO agent.credential_pool: credential pool xai-oauth: no available entries (all exhausted or empty)
+2026-12-16 17:51:38,337 INFO run_agent: Interrupt requested (soft): user sent a new message
+2026-12-16 17:51:56,999 INFO run_agent: OpenAI client created (agent_init, shared=True) thread=Thread-135 (_run_agent_streaming):281473543434528 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:57,130 INFO tools.deferral: tool_search activated (tier 1): 7 core/visible tools kept, 2 deferred (~733 tokens), listing full (budget ~4000 tokens)
+2026-12-16 17:51:57,152 INFO [3f554c2d8dea] agent.turn_context: conversation turn: session=3f554c2d8dea model=DeepSeek-V4.1-Flash-1017 provider=custom platform=webui history=2 msg='[Workspace::v1: /workspace] bonjour'
+2026-12-16 17:51:57,164 INFO run_agent: OpenAI client created (chat_completion_stream_request, shared=False) thread=Thread-137 (_run):281473577251104 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 17:51:59,212 INFO [3f554c2d8dea] agent.conversation_loop: API call #1: model=DeepSeek-V4.1-Flash-1017 provider=custom in=8205 out=372 total=8577 latency=2.0s id=chatcmpl-0de08765 hdr=0.14s ttfb=0.34s ttft=0.34s first=reasoning
+2026-12-16 17:51:59,213 INFO [3f554c2d8dea] agent.prompt_cache_lifecycle.warmer: prompt cache warming stopped: cache window not guaranteed warm (refreshes=0, spent=$0.0000)
+2026-12-16 17:51:59,252 INFO [3f554c2d8dea] agent.conversation_loop: Turn ended: reason=text_response(finish_reason=stop) model=DeepSeek-V4.1-Flash-1017 api_calls=1/20 budget=1/20 tool_turns=0 last_msg_role=assistant response_len=715 session=3f554c2d8dea
+2026-12-16 17:51:59,265 INFO agent.auxiliary_client: Auxiliary auto-detect: using main provider custom (DeepSeek-V4.1-Flash-1017)
+2026-12-16 17:51:59,265 INFO agent.auxiliary_client: Auxiliary title_generation: using custom (DeepSeek-V4.1-Flash-1017) at https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/
+2026-12-16 17:51:59,273 INFO [3f554c2d8dea] api.streaming: Projected history supplied and is a STRICT exact prefix of the returned list: keeping raw pre-turn context (3 rows) + 2 proven current-turn row(s); replayed history inside the suffix is stripped, the turn's own rows are kept verbatim (#7237 exact-prefix authority gate)
+2026-12-16 17:51:59,630 INFO api.streaming: title_status session=3f554c2d8dea status=llm reason=llm title='Salutation et attente du payload JSON' raw_preview=''
+2026-12-16 20:13:19,185 INFO run_agent: Shared OpenAI client retired (cache_evict, tcp_shutdown=0, fd_release=deferred_to_gc) thread=agent-evict-agent:gmgn-analyst:local:281472554889504 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 20:13:19,189 INFO run_agent: OpenAI client closed (cache_evict, shared=False, tcp_force_closed=0) thread=agent-evict-agent:gmgn-analyst:local:281472554889504 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 20:13:19,196 INFO run_agent: Shared OpenAI client retired (cache_evict, tcp_shutdown=0, fd_release=deferred_to_gc) thread=agent-evict-agent:gmgn-analyst:local:281472554889504 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 20:13:19,197 INFO run_agent: OpenAI client closed (cache_evict, shared=False, tcp_force_closed=0) thread=agent-evict-agent:gmgn-analyst:local:281472554889504 provider=custom base_url=https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 model=DeepSeek-V4.1-Flash-1017
+2026-12-16 20:17:36,680 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 20:17:36,682 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 20:17:36,683 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 20:17:36,732 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 20:17:36,734 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 20:17:36,735 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 20:17:36,740 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 20:17:36,742 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 20:17:36,744 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 20:17:36,747 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 20:17:36,753 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 20:17:36,753 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 20:17:36,757 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 20:17:36,769 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 20:17:36,780 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 20:17:36,784 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 20:17:36,787 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 20:17:36,788 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 20:17:36,789 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 20:17:36,790 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 20:17:36,791 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 20:17:36,792 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 20:17:36,793 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 20:17:36,794 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 20:17:36,795 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 20:17:36,796 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 20:17:36,797 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 20:17:36,797 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 20:17:36,798 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 54 enabled
+2026-12-16 20:17:43,887 INFO api.streaming: title_status session=deeb49c04212 status=llm_aux reason=llm_aux title='Sous-agent Market : demande de contexte token' raw_preview=''
+2026-12-16 20:24:41,435 INFO tools.terminal_tool: Cleaned up inactive environment for task: profile:gmgn-market:session:deeb49c04212

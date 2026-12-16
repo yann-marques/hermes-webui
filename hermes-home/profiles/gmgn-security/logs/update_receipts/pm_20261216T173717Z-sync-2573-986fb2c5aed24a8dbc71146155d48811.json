@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "kind": "sync",
+  "update_id": null,
+  "started_at": "2026-12-16T17:37:16.254331+00:00",
+  "steps": [],
+  "venv_rebuild": {
+    "ok": false,
+    "reason": "already in sync"
+  },
+  "feature_list": [
+    "all",
+    "anthropic",
+    "azure-identity",
+    "bedrock",
+    "documents",
+    "fal",
+    "google-chat",
+    "matrix",
+    "matrix-e2ee",
+    "messaging",
+    "otlp"
+  ],
+  "platform": null,
+  "outcome": "ok",
+  "warnings": [],
+  "refusal": null,
+  "exit_code": 0,
+  "finished_at": "2026-12-16T17:37:17.332501+00:00"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "identity": "e84079c39520fd83a678a41cbeaab2c01dc4c114",
-  "bootstrappedAt": "2026-12-16T17:17:18+0000",
+  "bootstrappedAt": "2026-12-16T17:31:19+0000",
   "results": {
     "adopt_blessed_checkout": {
       "ok": true,
@@ -23,9 +23,7 @@
       "skipped": "bundle-owns-launchers"
     },
     "install_default_plugins": {
-      "ok": true,
-      "spawned": false,
-      "owed": true
+      "ok": true
     }
   }
 }

@@ -1,0 +1,323 @@
+{
+  "_schema_version": 3,
+  "_source_fingerprint": {
+    "config_yaml": {
+      "path": "/home/hermeswebui/.hermes/profiles/gmgn-market/config.yaml",
+      "mtime_ns": 1797443391291400123,
+      "size": 1233
+    },
+    "auth_json": {
+      "path": "/home/hermeswebui/.hermes/profiles/gmgn-market/auth.json",
+      "missing": true
+    },
+    "env": [
+      [
+        "OVH_AI_ENDPOINTS_API_KEY",
+        "c3da661f5404ebc04958ed7bd6b113e612f74ba6eee269350199be2f0b922795"
+      ]
+    ],
+    "plugins": [
+      [
+        "google",
+        [
+          [
+            ".hermes-catalog.json",
+            1797442659716181395,
+            217
+          ],
+          [
+            "LICENSE",
+            1797442658882083661,
+            1540
+          ],
+          [
+            "README.md",
+            1797442658882529536,
+            2450
+          ],
+          [
+            "__init__.py",
+            1797442658882813703,
+            786
+          ],
+          [
+            "account.py",
+            1797442658883228828,
+            11083
+          ],
+          [
+            "account_auth.py",
+            1797442658883997245,
+            65690
+          ],
+          [
+            "account_client.py",
+            1797442658884449078,
+            12821
+          ],
+          [
+            "account_store.py",
+            1797442658884930745,
+            28915
+          ],
+          [
+            "api_key.py",
+            1797442658885322620,
+            6856
+          ],
+          [
+            "client.py",
+            1797442658885631120,
+            8447
+          ],
+          [
+            "dpop.py",
+            1797442658886019662,
+            14556
+          ],
+          [
+            "error_policy.py",
+            1797442658886508579,
+            30542
+          ],
+          [
+            "interactions.py",
+            1797442658887015412,
+            30893
+          ],
+          [
+            "long_decode.py",
+            1797442658887435246,
+            5355
+          ],
+          [
+            "native_adapter.py",
+            1797442658888204704,
+            52895
+          ],
+          [
+            "plugin.yaml",
+            1797442658888529871,
+            168
+          ],
+          [
+            "schema.py",
+            1797442658888904663,
+            9205
+          ],
+          [
+            "usage.py",
+            1797442658890388038,
+            5806
+          ],
+          [
+            "tests/conftest.py",
+            1797442658889365538,
+            1242
+          ],
+          [
+            "tests/test_account_usage.py",
+            1797442658889663079,
+            11363
+          ],
+          [
+            "tests/test_google_plugin.py",
+            1797442658890079288,
+            14124
+          ]
+        ]
+      ]
+    ],
+    "catalog": {
+      "provider_catalog_sha256": "465db97d028594891c476b80b4edd3d6f0f242b9e4134c3f77ae6e1277f48306",
+      "codex_models_cache": {
+        "path": "/home/hermeswebui/.codex/models_cache.json",
+        "missing": true
+      }
+    }
+  },
+  "_built_at": 1797452254.8898168,
+  "active_provider": "custom:ovh-ai-endpoints",
+  "default_model": "DeepSeek-V4.1-Flash-1017",
+  "configured_model_badges": {
+    "DeepSeek-V4.1-Flash-1017": {
+      "role": "primary",
+      "label": "Primary",
+      "provider": "custom:ovh-ai-endpoints"
+    },
+    "@custom:ovh-ai-endpoints:DeepSeek-V4.1-Flash-1017": {
+      "role": "primary",
+      "label": "Primary",
+      "provider": "custom:ovh-ai-endpoints"
+    }
+  },
+  "groups": [
+    {
+      "provider": "OVH AI Endpoints",
+      "provider_id": "custom:ovh-ai-endpoints",
+      "models": [
+        {
+          "id": "bge-m3",
+          "label": "bge-m3"
+        },
+        {
+          "id": "bge-multilingual-gemma2",
+          "label": "bge-multilingual-gemma2"
+        },
+        {
+          "id": "clef-flash",
+          "label": "clef-flash"
+        },
+        {
+          "id": "DeepSeek-V4.1-Flash-1017",
+          "label": "DeepSeek-V4.1-Flash-1017"
+        },
+        {
+          "id": "nvr-tts-de-de",
+          "label": "nvr-tts-de-de"
+        },
+        {
+          "id": "nvr-tts-en-us",
+          "label": "nvr-tts-en-us"
+        },
+        {
+          "id": "nvr-tts-es-es",
+          "label": "nvr-tts-es-es"
+        },
+        {
+          "id": "nvr-tts-it-it",
+          "label": "nvr-tts-it-it"
+        },
+        {
+          "id": "Qwen3-Embedding-8B",
+          "label": "Qwen3-Embedding-8B"
+        },
+        {
+          "id": "qwen3.6-35b-a3b",
+          "label": "qwen3.6-35b-a3b"
+        },
+        {
+          "id": "Qwen3Guard-Gen-0.6B",
+          "label": "Qwen3Guard-Gen-0.6B"
+        },
+        {
+          "id": "solaria-3",
+          "label": "solaria-3"
+        },
+        {
+          "id": "stable-diffusion-xl-base-v10",
+          "label": "stable-diffusion-xl-base-v10"
+        },
+        {
+          "id": "whisper-large-v3",
+          "label": "whisper-large-v3"
+        },
+        {
+          "id": "whisper-large-v3-turbo",
+          "label": "whisper-large-v3-turbo"
+        }
+      ],
+      "extra_models": [
+        {
+          "id": "gemma-4-26b-a4b",
+          "label": "gemma-4-26b-a4b"
+        },
+        {
+          "id": "gpt-oss-20b",
+          "label": "gpt-oss-20b"
+        },
+        {
+          "id": "gpt-oss-120b",
+          "label": "gpt-oss-120b"
+        },
+        {
+          "id": "laguna-xs-2.1",
+          "label": "laguna-xs-2.1"
+        },
+        {
+          "id": "Meta-Llama-3_3-70B-Instruct",
+          "label": "Meta-Llama-3_3-70B-Instruct"
+        },
+        {
+          "id": "Mistral-Small-3.2-24B-Instruct-2506",
+          "label": "Mistral-Small-3.2-24B-Instruct-2506"
+        },
+        {
+          "id": "nemotron3-nano-30b",
+          "label": "nemotron3-nano-30b"
+        },
+        {
+          "id": "nemotron3-omni-30b",
+          "label": "nemotron3-omni-30b"
+        },
+        {
+          "id": "Olala-v1.0-mini-7A1B",
+          "label": "Olala-v1.0-mini-7A1B"
+        },
+        {
+          "id": "Olala-v1.0-summarise",
+          "label": "Olala-v1.0-summarise"
+        },
+        {
+          "id": "Olala-v1.0-translate",
+          "label": "Olala-v1.0-translate"
+        },
+        {
+          "id": "Qwen2.5-VL-72B-Instruct",
+          "label": "Qwen2.5-VL-72B-Instruct"
+        },
+        {
+          "id": "qwen3-vl-30b-a3b",
+          "label": "qwen3-vl-30b-a3b"
+        },
+        {
+          "id": "Qwen3.5-9B",
+          "label": "Qwen3.5-9B"
+        },
+        {
+          "id": "Qwen3.5-397B-A17B",
+          "label": "Qwen3.5-397B-A17B"
+        },
+        {
+          "id": "Qwen3.6-27B",
+          "label": "Qwen3.6-27B"
+        },
+        {
+          "id": "Qwen3.8-27B",
+          "label": "Qwen3.8-27B"
+        },
+        {
+          "id": "Qwen3Guard-Gen-8B",
+          "label": "Qwen3Guard-Gen-8B"
+        }
+      ]
+    },
+    {
+      "provider": "Google AI Ultra plan",
+      "provider_id": "google-ai-ultra",
+      "models": [
+        {
+          "id": "@google-ai-ultra:gemini-4-hydrogen",
+          "label": "Gemini 4 Hydrogen"
+        },
+        {
+          "id": "@google-ai-ultra:gemini-4-neon",
+          "label": "Gemini 4 Neon"
+        },
+        {
+          "id": "@google-ai-ultra:gemini-4-carbon",
+          "label": "Gemini 4 Carbon"
+        },
+        {
+          "id": "@google-ai-ultra:gemini-3.5-flash-lite",
+          "label": "Gemini 3.5 Flash Lite"
+        },
+        {
+          "id": "@google-ai-ultra:gemini-flash-lite-latest",
+          "label": "Gemini Flash Lite Latest"
+        }
+      ]
+    }
+  ],
+  "_webui_version": "v0.52.797"
+}

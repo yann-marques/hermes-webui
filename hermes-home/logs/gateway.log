@@ -1,0 +1,23 @@
+2026-12-16 17:17:24,726 INFO gateway.control_socket: Gateway control socket listening at /home/hermes/.hermes/gateway.sock
+2026-12-16 17:17:25,168 INFO gateway.run: Starting Hermes Gateway...
+2026-12-16 17:17:25,170 INFO gateway.run: Session storage: /home/hermes/.hermes/sessions
+2026-12-16 17:17:25,175 INFO gateway.run: Agent budget: max_iterations=unlimited (agent.max_turns from config.yaml, else the HERMES_MAX_ITERATIONS bridge)
+2026-12-16 17:17:25,175 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-12-16 17:17:25,489 INFO gateway.run: Connecting to api_server...
+2026-12-16 17:17:25,499 WARNING gateway.platforms.api_server: [Api_Server] API server is network-accessible (0.0.0.0) AND the terminal backend is 'local' (unsandboxed). Agent work dispatched through this endpoint runs as the host user with full terminal/file access. Strongly consider a sandboxed backend (terminal.backend: docker) and firewalling this port to trusted networks only.
+2026-12-16 17:17:25,510 INFO gateway.platforms.api_server: [Api_Server] API server listening on http://0.0.0.0:8642 (model: hermes-agent)
+2026-12-16 17:17:25,582 INFO gateway.run: ✓ api_server connected
+2026-12-16 17:17:25,909 INFO gateway.run: Gateway running with 1 platform(s)
+2026-12-16 17:17:25,922 INFO gateway.run: Channel directory built: 0 target(s)
+2026-12-16 17:17:26,822 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-16 17:17:26,822 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-16 17:17:31,349 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-16 17:17:31,349 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-16 17:17:39,503 INFO gateway.run: Model context warmed: anthropic/claude-opus-4.6 -> 1000000 tokens (detected)
+2026-12-16 17:17:39,506 INFO gateway.run: Turn machinery warmed in 14.3s (19 tool schema(s) materialized)
+2026-12-16 17:17:39,608 INFO gateway.run: Press Ctrl+C to stop
+2026-12-16 17:17:39,611 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/home/hermes/.hermes/kanban/.dispatcher.lock)
+2026-12-16 17:17:39,613 INFO gateway.run: kanban dispatcher: kanban.max_in_progress unset; using memory-derived default max_in_progress=8 (set kanban.max_in_progress in config.yaml to override)
+2026-12-16 17:17:42,188 INFO gateway.run: Cron scheduler will tick 1 profile(s): ['default']
+2026-12-16 17:17:42,194 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-12-16 17:17:44,616 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)

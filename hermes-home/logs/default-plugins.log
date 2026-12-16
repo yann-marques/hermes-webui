@@ -1,0 +1,140 @@
+2026-12-16 17:17:08,457 default-plugins HTTP Request: GET https://hermes-agent.nousresearch.com/docs/api/plugin-catalog.json "HTTP/1.1 301 Moved Permanently"
+2026-12-16 17:17:08,519 default-plugins HTTP Request: GET https://nousresearch.github.io/hermes-agent/docs/api/plugin-catalog.json "HTTP/1.1 200 OK"
+2026-12-16 17:17:13,611 default-plugins plugin scan passed for google: Allowed (clean scan)
+2026-12-16 17:17:14,903 default-plugins Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:17:14,905 default-plugins Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:17:14,908 default-plugins Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:17:14,974 default-plugins Plugin 'default' registered delegation provider: default
+2026-12-16 17:17:14,982 default-plugins Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:17:14,984 default-plugins Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:17:14,993 default-plugins Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:17:14,996 default-plugins Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:17:14,999 default-plugins Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:17:15,002 default-plugins Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:17:15,009 default-plugins Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:17:15,009 default-plugins Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:17:15,013 default-plugins Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:17:15,682 default-plugins Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:17:15,693 default-plugins Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:17:15,697 default-plugins Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:17:15,702 default-plugins Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:17:15,707 default-plugins Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:17:15,710 default-plugins Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:17:15,711 default-plugins Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:17:15,726 default-plugins Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:17:15,729 default-plugins Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:17:15,730 default-plugins Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:17:15,732 default-plugins Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:17:15,734 default-plugins Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:17:15,736 default-plugins Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:17:15,738 default-plugins Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:17:15,742 default-plugins Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:17:15,769 default-plugins Plugin discovery complete: 56 found, 54 enabled
+2026-12-16 17:17:15,818 default-plugins   · timing google: fetch+place 4.5s, enable+deps 0.0s, load 1.1s, total 5.7s (ok)
+2026-12-16 17:17:15,819 default-plugins   ✓ Installed default plugin 'google' for profile 'default'
+2026-12-16 17:17:15,894 default-plugins default plugins: the start goes on; hermes-mobile-app-connector, qqbot, weixin install in the background (a running gateway serves each platform as it lands)
+2026-12-16 17:17:18,174 default-plugins HTTP Request: GET https://hermes-agent.nousresearch.com/docs/api/plugin-catalog.json "HTTP/1.1 301 Moved Permanently"
+2026-12-16 17:17:18,202 default-plugins HTTP Request: GET https://nousresearch.github.io/hermes-agent/docs/api/plugin-catalog.json "HTTP/1.1 200 OK"
+2026-12-16 17:17:20,476 default-plugins plugin scan passed for hermes-mobile-app-connector: Allowed (clean scan)
+2026-12-16 17:17:21,355 default-plugins Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:17:21,356 default-plugins Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:17:21,357 default-plugins Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:17:21,416 default-plugins Plugin 'default' registered delegation provider: default
+2026-12-16 17:17:21,418 default-plugins Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:17:21,419 default-plugins Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:17:21,424 default-plugins Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:17:21,426 default-plugins Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:17:21,428 default-plugins Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:17:21,431 default-plugins Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:17:21,437 default-plugins Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:17:21,437 default-plugins Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:17:21,442 default-plugins Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:17:21,456 default-plugins Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:17:21,611 default-plugins Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:17:21,654 default-plugins Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:17:21,660 default-plugins Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:17:21,662 default-plugins Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:17:21,663 default-plugins Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:17:21,664 default-plugins Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:17:21,665 default-plugins Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:17:21,665 default-plugins Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:17:21,666 default-plugins Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:17:21,667 default-plugins Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:17:21,668 default-plugins Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:17:21,669 default-plugins Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:17:21,670 default-plugins Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:17:21,671 default-plugins Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:17:21,693 default-plugins capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:21,738 default-plugins Plugin discovery complete: 57 found, 55 enabled
+2026-12-16 17:17:21,829 default-plugins   · timing hermes-mobile-app-connector: fetch+place 5.3s, enable+deps 0.0s, load 0.6s, total 5.9s (ok)
+2026-12-16 17:17:21,829 default-plugins   ✓ Installed default plugin 'hermes-mobile-app-connector' for profile 'default'
+2026-12-16 17:17:25,001 default-plugins plugin scan passed for qqbot: Allowed (clean scan)
+2026-12-16 17:17:25,862 default-plugins Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:17:25,863 default-plugins Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:17:25,864 default-plugins Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:17:25,909 default-plugins Plugin 'default' registered delegation provider: default
+2026-12-16 17:17:25,911 default-plugins Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:17:25,913 default-plugins Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:17:25,917 default-plugins Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:17:25,918 default-plugins Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:17:25,921 default-plugins Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:17:25,923 default-plugins Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:17:25,929 default-plugins Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:17:25,929 default-plugins Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:17:25,932 default-plugins Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:17:25,944 default-plugins Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:17:25,954 default-plugins Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:17:25,957 default-plugins Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:17:25,960 default-plugins Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:17:25,961 default-plugins Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:17:25,962 default-plugins Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:17:25,963 default-plugins Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:17:25,963 default-plugins Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:17:25,964 default-plugins Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:17:25,965 default-plugins Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:17:25,966 default-plugins Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:17:25,966 default-plugins Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:17:25,967 default-plugins Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:17:25,967 default-plugins Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:17:25,968 default-plugins Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:17:26,003 default-plugins capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:26,011 default-plugins capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:26,083 default-plugins Plugin discovery complete: 58 found, 56 enabled
+2026-12-16 17:17:26,898 default-plugins   · timing qqbot: fetch+place 3.9s, enable+deps 0.0s, load 1.1s, total 5.1s (ok)
+2026-12-16 17:17:26,899 default-plugins   ✓ Installed default plugin 'qqbot' for profile 'default'
+2026-12-16 17:17:29,737 default-plugins plugin scan passed for weixin: Allowed (clean scan)
+2026-12-16 17:17:30,604 default-plugins Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:17:30,605 default-plugins Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:17:30,606 default-plugins Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:17:30,660 default-plugins Plugin 'default' registered delegation provider: default
+2026-12-16 17:17:30,662 default-plugins Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:17:30,664 default-plugins Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:17:30,670 default-plugins Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:17:30,672 default-plugins Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:17:30,675 default-plugins Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:17:30,678 default-plugins Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:17:30,685 default-plugins Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:17:30,685 default-plugins Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:17:30,690 default-plugins Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:17:30,704 default-plugins Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:17:30,716 default-plugins Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:17:30,720 default-plugins Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:17:30,724 default-plugins Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:17:30,725 default-plugins Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:17:30,727 default-plugins Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:17:30,729 default-plugins Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:17:30,730 default-plugins Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:17:30,732 default-plugins Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:17:30,733 default-plugins Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:17:30,733 default-plugins Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:17:30,734 default-plugins Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:17:30,736 default-plugins Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:17:30,737 default-plugins Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:17:30,738 default-plugins Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:17:30,798 default-plugins capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:30,808 default-plugins capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:30,818 default-plugins capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:30,840 default-plugins Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:17:31,395 default-plugins   · timing weixin: fetch+place 3.5s, enable+deps 0.0s, load 1.0s, total 4.5s (ok)
+2026-12-16 17:17:31,396 default-plugins   ✓ Installed default plugin 'weixin' for profile 'default'
+2026-12-16 17:17:31,490 default-plugins default plugins pass: lock wait 0.0s, installs 21.3s, 1 home(s), installed ['google', 'hermes-mobile-app-connector', 'qqbot', 'weixin'], owed none

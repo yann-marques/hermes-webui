@@ -1,0 +1,142 @@
+2026-12-16 17:17:17,901 INFO hermes_cli.boot_bootstrap: home maintenance: code changed to e84079c39520, running steps
+2026-12-16 17:17:19,214 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:17:19,234 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:17:19,263 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:17:19,628 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:17:19,656 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:17:19,687 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:17:19,696 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:17:19,705 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:17:19,723 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:17:19,729 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:17:19,745 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:17:19,745 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:17:19,766 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:17:19,990 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:17:20,105 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:17:20,113 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:17:20,131 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:17:20,172 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:17:20,183 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:17:20,203 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:17:20,251 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:17:20,260 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:17:20,280 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:17:20,289 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:17:20,295 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:17:20,313 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:17:20,350 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:17:20,399 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:17:20,401 INFO hermes_cli.plugins: Plugin discovery complete: 56 found, 54 enabled
+2026-12-16 17:17:20,942 INFO hermes_cli.gateway_multiplex_mode: Single-profile install: gateway.multiplex_profiles unset, serving the default profile only.
+2026-12-16 17:17:24,148 WARNING hermes_state: state.db: database directory is on a cross-VM filesystem (virtiofs/9p — typical for Docker Desktop / OrbStack / Podman host bind mounts). SQLite WAL shared-memory is not coherent across the VM boundary and can silently corrupt the database, so journal_mode=DELETE is used instead. To restore WAL concurrency, move the database onto a native volume (e.g. a named Docker volume) instead of a host bind mount. This message fires once per process per database.
+2026-12-16 17:17:24,726 INFO gateway.control_socket: Gateway control socket listening at /home/hermes/.hermes/gateway.sock
+2026-12-16 17:17:25,168 INFO gateway.run: Starting Hermes Gateway...
+2026-12-16 17:17:25,170 INFO gateway.run: Session storage: /home/hermes/.hermes/sessions
+2026-12-16 17:17:25,175 INFO gateway.run: Agent budget: max_iterations=unlimited (agent.max_turns from config.yaml, else the HERMES_MAX_ITERATIONS bridge)
+2026-12-16 17:17:25,175 INFO gateway.run: Secret redaction: ENABLED (tool output, logs, and chat responses are scrubbed before delivery)
+2026-12-16 17:17:25,278 INFO run_agent: Loaded environment variables from /home/hermes/.hermes/.env
+2026-12-16 17:17:25,392 WARNING hermes_state: response_store.db: database directory is on a cross-VM filesystem (virtiofs/9p — typical for Docker Desktop / OrbStack / Podman host bind mounts). SQLite WAL shared-memory is not coherent across the VM boundary and can silently corrupt the database, so journal_mode=DELETE is used instead. To restore WAL concurrency, move the database onto a native volume (e.g. a named Docker volume) instead of a host bind mount. This message fires once per process per database.
+2026-12-16 17:17:25,454 WARNING hermes_state: runs_idempotency.db: database directory is on a cross-VM filesystem (virtiofs/9p — typical for Docker Desktop / OrbStack / Podman host bind mounts). SQLite WAL shared-memory is not coherent across the VM boundary and can silently corrupt the database, so journal_mode=DELETE is used instead. To restore WAL concurrency, move the database onto a native volume (e.g. a named Docker volume) instead of a host bind mount. This message fires once per process per database.
+2026-12-16 17:17:25,489 INFO gateway.run: Connecting to api_server...
+2026-12-16 17:17:25,499 WARNING gateway.platforms.api_server: [Api_Server] API server is network-accessible (0.0.0.0) AND the terminal backend is 'local' (unsandboxed). Agent work dispatched through this endpoint runs as the host user with full terminal/file access. Strongly consider a sandboxed backend (terminal.backend: docker) and firewalling this port to trusted networks only.
+2026-12-16 17:17:25,510 INFO gateway.platforms.api_server: [Api_Server] API server listening on http://0.0.0.0:8642 (model: hermes-agent)
+2026-12-16 17:17:25,582 INFO gateway.run: ✓ api_server connected
+2026-12-16 17:17:25,909 INFO gateway.run: Gateway running with 1 platform(s)
+2026-12-16 17:17:25,922 INFO gateway.run: Channel directory built: 0 target(s)
+2026-12-16 17:17:26,532 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:17:26,541 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:17:26,542 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:17:26,591 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:17:26,593 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:17:26,595 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:17:26,599 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:17:26,601 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:17:26,603 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:17:26,606 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:17:26,612 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:17:26,612 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:17:26,616 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:17:26,627 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:17:26,637 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:17:26,641 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:17:26,644 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:17:26,646 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:17:26,647 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:17:26,648 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:17:26,649 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:17:26,650 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:17:26,651 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:17:26,652 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:17:26,653 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:17:26,655 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:17:26,656 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:17:26,657 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:17:26,702 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:26,732 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:26,756 INFO hermes_cli.plugins: Plugin discovery complete: 58 found, 56 enabled
+2026-12-16 17:17:26,822 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-16 17:17:26,822 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-16 17:17:26,857 INFO tools.registry: check_fn _browser_cdp_check returned False; dependent tools will be unavailable this turn
+2026-12-16 17:17:26,858 INFO tools.registry: check_fn _browser_dialog_check returned False; dependent tools will be unavailable this turn
+2026-12-16 17:17:26,907 INFO tools.registry: check_fn check_computer_use_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:17:26,915 INFO tools.registry: check_fn check_image_generation_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:17:26,916 INFO tools.registry: check_fn has_paired_device returned False; dependent tools will be unavailable this turn
+2026-12-16 17:17:26,917 INFO tools.registry: check_fn can_update_reminders returned False; dependent tools will be unavailable this turn
+2026-12-16 17:17:26,949 INFO tools.registry: check_fn check_vision_requirements returned False; dependent tools will be unavailable this turn
+2026-12-16 17:17:31,021 INFO hermes_cli.plugins: Plugin 'browser-browser-use' registered browser provider: browser-use
+2026-12-16 17:17:31,023 INFO hermes_cli.plugins: Plugin 'browser-browserbase' registered browser provider: browserbase
+2026-12-16 17:17:31,025 INFO hermes_cli.plugins: Plugin 'browser-firecrawl' registered browser provider: firecrawl
+2026-12-16 17:17:31,088 INFO hermes_cli.plugins: Plugin 'default' registered delegation provider: default
+2026-12-16 17:17:31,091 INFO hermes_cli.plugins: Plugin 'deepinfra' registered image_gen provider: deepinfra
+2026-12-16 17:17:31,093 INFO hermes_cli.plugins: Plugin 'fal' registered image_gen provider: fal
+2026-12-16 17:17:31,099 INFO hermes_cli.plugins: Plugin 'krea' registered image_gen provider: krea
+2026-12-16 17:17:31,101 INFO hermes_cli.plugins: Plugin 'meta-ai-image-gen' registered image_gen provider: meta-ai
+2026-12-16 17:17:31,104 INFO hermes_cli.plugins: Plugin 'openai' registered image_gen provider: openai
+2026-12-16 17:17:31,107 INFO hermes_cli.plugins: Plugin 'openai-codex' registered image_gen provider: openai-codex
+2026-12-16 17:17:31,114 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: openrouter
+2026-12-16 17:17:31,115 INFO hermes_cli.plugins: Plugin 'openrouter' registered image_gen provider: nous
+2026-12-16 17:17:31,120 INFO hermes_cli.plugins: Plugin 'xai' registered image_gen provider: xai
+2026-12-16 17:17:31,133 INFO hermes_cli.plugins: Plugin 'deepinfra' registered video_gen provider: deepinfra
+2026-12-16 17:17:31,145 INFO hermes_cli.plugins: Plugin 'fal' registered video_gen provider: fal
+2026-12-16 17:17:31,150 INFO hermes_cli.plugins: Plugin 'openrouter' registered video_gen provider: openrouter
+2026-12-16 17:17:31,155 INFO hermes_cli.plugins: Plugin 'xai' registered video_gen provider: xai
+2026-12-16 17:17:31,157 INFO hermes_cli.plugins: Plugin 'web-brave-free' registered web provider: brave-free
+2026-12-16 17:17:31,159 INFO hermes_cli.plugins: Plugin 'web-ddgs' registered web provider: ddgs
+2026-12-16 17:17:31,161 INFO hermes_cli.plugins: Plugin 'web-exa' registered web provider: exa
+2026-12-16 17:17:31,163 INFO hermes_cli.plugins: Plugin 'web-firecrawl' registered web provider: firecrawl
+2026-12-16 17:17:31,164 INFO hermes_cli.plugins: Plugin 'web-keenable' registered web provider: keenable
+2026-12-16 17:17:31,166 INFO hermes_cli.plugins: Plugin 'web-openai-native' registered web provider: openai-native
+2026-12-16 17:17:31,167 INFO hermes_cli.plugins: Plugin 'web-parallel' registered web provider: parallel
+2026-12-16 17:17:31,169 INFO hermes_cli.plugins: Plugin 'web-perplexity' registered web provider: perplexity
+2026-12-16 17:17:31,171 INFO hermes_cli.plugins: Plugin 'web-searxng' registered web provider: searxng
+2026-12-16 17:17:31,173 INFO hermes_cli.plugins: Plugin 'web-tavily' registered web provider: tavily
+2026-12-16 17:17:31,174 INFO hermes_cli.plugins: Plugin 'web-xai' registered web provider: xai
+2026-12-16 17:17:31,237 INFO hermes_cli.plugin_capabilities: capability_check plugin=hermes-mobile-app-connector capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:31,272 INFO hermes_cli.plugin_capabilities: capability_check plugin=qqbot capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:31,298 INFO hermes_cli.plugin_capabilities: capability_check plugin=weixin capability=tools.override decision=deny checked_by=plugin_capability_granted evidence=not granted
+2026-12-16 17:17:31,316 INFO hermes_cli.plugins: Plugin discovery complete: 59 found, 57 enabled
+2026-12-16 17:17:31,349 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-16 17:17:31,349 INFO gateway.run_plugin_rewire: Re-wired plugin handlers on 1 adapter(s)
+2026-12-16 17:17:33,435 INFO tools.deferral: tool_search activated (tier 1): 16 core/visible tools kept, 6 deferred (~4652 tokens), listing full (budget ~4000 tokens)
+2026-12-16 17:17:36,217 INFO aiohttp.access: 192.168.147.3 [16/Dec/2026:17:17:36 +0000] "GET /health HTTP/1.1" 200 544 "-" "Python-urllib/3.14"
+2026-12-16 17:17:39,503 INFO gateway.run: Model context warmed: anthropic/claude-opus-4.6 -> 1000000 tokens (detected)
+2026-12-16 17:17:39,506 INFO gateway.run: Turn machinery warmed in 14.3s (19 tool schema(s) materialized)
+2026-12-16 17:17:39,608 INFO gateway.run: Press Ctrl+C to stop
+2026-12-16 17:17:39,611 INFO gateway.run: kanban dispatcher: holding singleton dispatcher lock (/home/hermes/.hermes/kanban/.dispatcher.lock)
+2026-12-16 17:17:39,613 INFO gateway.run: kanban dispatcher: kanban.max_in_progress unset; using memory-derived default max_in_progress=8 (set kanban.max_in_progress in config.yaml to override)
+2026-12-16 17:17:42,188 INFO gateway.run: Cron scheduler will tick 1 profile(s): ['default']
+2026-12-16 17:17:42,189 INFO cron.scheduler_provider: In-process cron scheduler started (interval=60s)
+2026-12-16 17:17:42,190 INFO cron.scheduler_provider: Multiplex cron scheduler started for 1 profile(s): ['default'] (re-enumerated every cycle)
+2026-12-16 17:17:42,194 INFO gateway.run: Gateway housekeeping started (interval=60s)
+2026-12-16 17:17:42,203 WARNING hermes_state: cron/executions.db: database directory is on a cross-VM filesystem (virtiofs/9p — typical for Docker Desktop / OrbStack / Podman host bind mounts). SQLite WAL shared-memory is not coherent across the VM boundary and can silently corrupt the database, so journal_mode=DELETE is used instead. To restore WAL concurrency, move the database onto a native volume (e.g. a named Docker volume) instead of a host bind mount. This message fires once per process per database.
+2026-12-16 17:17:44,454 INFO hermes_cli.web_server: Mounted plugin API routes: /api/plugins/hermes-mobile-app-connector/
+2026-12-16 17:17:44,463 INFO hermes_cli.web_server: Mounted plugin API routes: /api/plugins/hermes-achievements/
+2026-12-16 17:17:44,517 INFO hermes_cli.web_server: Mounted plugin API routes: /api/plugins/kanban/
+2026-12-16 17:17:44,549 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=513708->474336 rss_anon_kib=472364->432992 threads=20 duration_ms=1.4
+2026-12-16 17:17:44,616 INFO gateway.run: kanban dispatcher: embedded in gateway (interval=60.0s)
+2026-12-16 17:17:44,630 WARNING hermes_state: kanban.db (kanban.db): database directory is on a cross-VM filesystem (virtiofs/9p — typical for Docker Desktop / OrbStack / Podman host bind mounts). SQLite WAL shared-memory is not coherent across the VM boundary and can silently corrupt the database, so journal_mode=DELETE is used instead. To restore WAL concurrency, move the database onto a native volume (e.g. a named Docker volume) instead of a host bind mount. This message fires once per process per database.
+2026-12-16 17:18:24,668 INFO hermes_state: read pool stats for /home/hermes/.hermes/state.db: reads=0 peak_in_use=0/8 waits=0 wait_total=0.000s wait_max=0.000s waits_unserved=0 writer_reads=73
+2026-12-16 17:18:44,617 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=475424->464888 rss_anon_kib=444248->433712 threads=21 duration_ms=1.4
+2026-12-16 17:19:24,746 INFO hermes_state: read pool stats for /home/hermes/.hermes/state.db: reads=0 peak_in_use=0/8 waits=0 wait_total=0.000s wait_max=0.000s waits_unserved=0 writer_reads=133
+2026-12-16 17:19:44,656 INFO hermes_cli.mem_trim: memory trim: reason=messaging gateway housekeeping malloc_trim=1 collected=False rss_kib=460836->459212 rss_anon_kib=435492->433868 threads=21 duration_ms=1.2

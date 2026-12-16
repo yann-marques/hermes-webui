@@ -1,0 +1,1 @@
+{"identity": "e84079c39520fd83a678a41cbeaab2c01dc4c114", "defaults_hash": "10e2506c4547faa5dc1af76accdb3c8352d6e97e8859783ac136704374148724", "defaults": ["google", "hermes-mobile-app-connector", "qqbot", "weixin"], "live_cache_sig": {"/home/hermes/.hermes/cache/plugin-catalog.json": "1797441438432650777:6511253"}}

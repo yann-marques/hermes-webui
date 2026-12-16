@@ -1,0 +1,1 @@
+{"pid": 275, "kind": "hermes-gateway", "argv": ["hermes", "gateway", "run", "--replace"], "start_time": 7752692, "hermes_home": "/home/hermes/.hermes", "pidns": "4026532400"}
